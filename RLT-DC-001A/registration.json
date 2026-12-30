@@ -1,0 +1,1126 @@
+{
+ "id": "RLT-DC-001A",
+ "title": "Independent verification of David Swanagon's DataCenter research",
+ "date": "2026-12-30",
+ "status": "REGISTERED_AWAITING_APPROVAL",
+ "base": {
+  "repository": "thinkthoughts/DataCenter",
+  "upstream": "theorem46/DataCenter",
+  "commit": "90de1511b6b640eaf462675131ba51e331ca5653",
+  "tree": "29aa6872de458ed22e926d6263c45b8141d47a57",
+  "first_commit": "b10f52532a3473d3cdb6974d820e63db625e26ea",
+  "branch": "rlt-dc-001a"
+ },
+ "manuscript": {
+  "status": "NOT_SUPPLIED",
+  "title": "Reimagining the Data Center: AI Computation as the First Stage of an Integrated Energy System",
+  "doi_in_archive": "10.5281/zenodo.24419368",
+  "sha256": null,
+  "note": "No manuscript file reached the registration session. Claims are taken from README.md and Experiment Logs/paper_figures.tex. A public index lists 10.5281/zenodo.24419367; the relation of the two DOIs is to be settled at S0."
+ },
+ "accepted_studies": {
+  "RLT-RL-004A": "154b03662948aa7af94952a0f4930b409d94a7a8",
+  "RLT-RL-004B": "ade5728c0aa18e2a1bb07bd409011cbd813815df"
+ },
+ "inventory": {
+  "protocols": "inventory/protocols.json",
+  "checks": "inventory/checks.json",
+  "faults": "inventory/faults.json",
+  "registry": "inventory/registry.json"
+ },
+ "evidence_classes": [
+  {
+   "id": "ALGEBRAIC",
+   "meaning": "a closed-form consequence of stated formulas and inputs",
+   "establishes": "the formulas, for the stated range"
+  },
+  {
+   "id": "NUMERIC",
+   "meaning": "a computation on discrete geometry or on the archive's code",
+   "establishes": "the registered cases, on the named machine where relevant"
+  },
+  {
+   "id": "MODEL",
+   "meaning": "an output of a thermodynamic or economic model",
+   "establishes": "the model under its assumptions"
+  },
+  {
+   "id": "SOURCE",
+   "meaning": "agreement or disagreement with a cited document",
+   "establishes": "what the document says"
+  },
+  {
+   "id": "PHYSICAL",
+   "meaning": "an instrument reading on real hardware",
+   "establishes": "that hardware in that test; this study plans none"
+  }
+ ],
+ "verdicts": [
+  "CONFIRMED",
+  "REFUTED",
+  "INCOMPLETE",
+  "NOT_TESTABLE_HERE",
+  "RECLASSIFIED"
+ ],
+ "claims": [
+  {
+   "id": "CL-01",
+   "paraphrase": "All electricity drawn by the chips leaves as heat",
+   "protocols": "E1, E3",
+   "source": "README.md:27",
+   "topic": "energy",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-02",
+   "paraphrase": "One computation of the deepest tier costs US$360M at the energy site; each developer alone, US$461M; 92% saved at ten developers, 98% at fifty",
+   "protocols": "E9",
+   "source": "README.md:33",
+   "topic": "amortization",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-03",
+   "paraphrase": "Certifiable precision improves at second order, 10.3% to 0.17%",
+   "protocols": "E9",
+   "source": "README.md:35",
+   "topic": "dataset",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-04",
+   "paraphrase": "Shared-basis fits have 2.4 to 11 times lower error in 24 of 24 comparisons",
+   "protocols": "E9",
+   "source": "README.md:35",
+   "topic": "dataset",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-05",
+   "paraphrase": "Covariant solves take 228 times fewer iterations than gradient descent and 18 times fewer than conjugate gradients",
+   "protocols": "E9",
+   "source": "README.md:35",
+   "topic": "amortization",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-06",
+   "paraphrase": "SiC chips carry full power to a coolant at 300 to 465 degC",
+   "protocols": "E1, E4",
+   "source": "README.md:37",
+   "topic": "temperature",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-07",
+   "paraphrase": "24.0 to 35.0% of the heat returns as electricity; 21.3% at the least favourable corner",
+   "protocols": "E3, E7",
+   "source": "README.md:37",
+   "topic": "energy",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-08",
+   "paraphrase": "The remainder of that heat serves every steam band and solvent regeneration",
+   "protocols": "E6, E8",
+   "source": "README.md:37",
+   "topic": "temperature",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-09",
+   "paraphrase": "Desalination yields up to 23,841 cubic metres a day per 100 MW",
+   "protocols": "E3",
+   "source": "README.md:37",
+   "topic": "temperature",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-10",
+   "paraphrase": "The silicon junction limit holds recovery to 3.0%",
+   "protocols": "E3, E4",
+   "source": "README.md:37",
+   "topic": "temperature",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-11",
+   "paraphrase": "1,380 TBtu a year of US refinery process heat (62%) lies within reach",
+   "protocols": "E8",
+   "source": "README.md:39",
+   "topic": "temperature",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-12",
+   "paraphrase": "Supplying it frees at least 41% of refinery fuel and avoids at least 73 Mt of CO2; it is the heat of 46 GW",
+   "protocols": "E8",
+   "source": "README.md:39",
+   "topic": "carbon",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-13",
+   "paraphrase": "For the same computation and process heat, 52 to 54% less purchased energy",
+   "protocols": "E8",
+   "source": "README.md:39",
+   "topic": "matching",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-14",
+   "paraphrase": "1.6 to 1.9 Mt of CO2 avoided per gigawatt-year",
+   "protocols": "E8",
+   "source": "README.md:39",
+   "topic": "carbon",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-15",
+   "paraphrase": "CLAIM entries are tested and never used as inputs",
+   "protocols": "D",
+   "source": "README.md:43",
+   "topic": "provenance",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-16",
+   "paraphrase": "Dataset checksums are verified before any check runs",
+   "protocols": "E2",
+   "source": "README.md:77",
+   "topic": "replay",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-17",
+   "paraphrase": "Every range has its least favourable end as nominal and is exercised in full",
+   "protocols": "D, E7",
+   "source": "README.md:75",
+   "topic": "provenance",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-18",
+   "paraphrase": "All 41 injected faults are caught",
+   "protocols": "E1 to E9",
+   "source": "README.md:139",
+   "topic": "faults",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  },
+  {
+   "id": "CL-19",
+   "paraphrase": "The consequences are measured rather than asserted",
+   "protocols": "all",
+   "source": "README.md:31",
+   "topic": "correspondence",
+   "manuscript_locator": "PENDING_MANUSCRIPT"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H-01",
+   "topic": "replay",
+   "evidence_class": "NUMERIC",
+   "basis": "READ",
+   "hypothesis": "A replay in the frozen environment produces the same 454 check names with 454 PASS",
+   "prediction": "holds",
+   "refuted_if": "a missing, extra, renamed or failing check",
+   "stage": "S1",
+   "claims": [
+    "CL-18"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-02",
+   "topic": "replay",
+   "evidence_class": "NUMERIC",
+   "basis": "BLIND",
+   "hypothesis": "Printed values, elapsed and local-rate fields excepted, match the recorded logs",
+   "prediction": "E3 to E8 and D match exactly as printed; E1, E2 and E9 differ only in residual-size digits (magnitude below 1e-9)",
+   "refuted_if": "any other printed difference",
+   "stage": "S1",
+   "claims": [],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-03",
+   "topic": "replay",
+   "evidence_class": "NUMERIC",
+   "basis": "BLIND",
+   "hypothesis": "Regenerated dataset files are numerically equivalent to the committed files and differ in bytes",
+   "prediction": "bytes differ on a second machine; eigenvalues agree to 1e-9 relative; eigenspaces agree as mass-weighted projectors to 1e-6",
+   "refuted_if": "a larger eigenvalue or projector difference, or byte equality",
+   "stage": "S1",
+   "claims": [
+    "CL-16"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-04",
+   "topic": "replay",
+   "evidence_class": "NUMERIC",
+   "basis": "READ",
+   "hypothesis": "E2 hashes files that the same run has just written, so its 12 checksum checks are independent of the committed slice",
+   "prediction": "with one committed entry altered beforehand, E2 still reports 75/75",
+   "refuted_if": "E2 reports the altered committed entry",
+   "stage": "S2",
+   "claims": [
+    "CL-16"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-05",
+   "topic": "checks",
+   "evidence_class": "NUMERIC",
+   "basis": "READ",
+   "hypothesis": "The checks statically classed IDENTITY keep their verdict across every admissible input",
+   "prediction": "PASS under every registered admissible perturbation of the registry",
+   "refuted_if": "an admissible perturbation that turns one of them to FAIL (the check is then reclassified and the miss kept)",
+   "stage": "S2",
+   "claims": [],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-06",
+   "topic": "faults",
+   "evidence_class": "NUMERIC",
+   "basis": "READ",
+   "hypothesis": "The 41 faults divide as registered in inventory/faults.json",
+   "prediction": "23 PRODUCTION_PREDICATE, 7 OWN_PREDICATE, 9 ARITHMETIC, 2 RESTATEMENT",
+   "refuted_if": "any fault whose traced path contradicts its class",
+   "stage": "S2",
+   "claims": [
+    "CL-18"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-07",
+   "topic": "faults",
+   "evidence_class": "NUMERIC",
+   "basis": "READ",
+   "hypothesis": "The non-convergence sentinel (-1) satisfies the E9.3 production comparisons",
+   "prediction": "with the singular preconditioner given to PCG alone at every level, CK-E9-009, -010, -014, -015, -019 and -020 stay PASS",
+   "refuted_if": "any of the six turns to FAIL",
+   "stage": "S2",
+   "claims": [
+    "CL-05",
+    "CL-18"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-08",
+   "topic": "faults",
+   "evidence_class": "NUMERIC",
+   "basis": "READ",
+   "hypothesis": "With leakage switched off, the production check CK-E4-001 passes and CK-E4-003 fails",
+   "prediction": "holds",
+   "refuted_if": "either verdict differs",
+   "stage": "S2",
+   "claims": [
+    "CL-18"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-09",
+   "topic": "energy",
+   "evidence_class": "NUMERIC",
+   "basis": "READ",
+   "hypothesis": "The facility closure is independent of the desalination internals, and the negative-loss fault is caught by the GOR bound alone",
+   "prediction": "holds: MED and facility closure rows stay PASS, the GOR row fails",
+   "refuted_if": "a closure row fails under med_loss = -0.5",
+   "stage": "S2",
+   "claims": [
+    "CL-07"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-10",
+   "topic": "energy",
+   "evidence_class": "MODEL",
+   "basis": "READ",
+   "hypothesis": "An independent implementation of the cycles reproduces the recovery figures",
+   "prediction": "3.0, 24.0, 35.0 and 21.3% within 0.1 point",
+   "refuted_if": "a difference above 0.1 point after both state points are reconciled",
+   "stage": "S3",
+   "claims": [
+    "CL-07",
+    "CL-10"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-11",
+   "topic": "energy",
+   "evidence_class": "MODEL",
+   "basis": "BLIND",
+   "hypothesis": "The least favourable corner is the minimum over the whole swept box",
+   "prediction": "a 10,000-point low-discrepancy search with local refinement finds no recovery below 21.30%",
+   "refuted_if": "a valid point below 21.29%",
+   "stage": "S3",
+   "claims": [
+    "CL-07"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-12",
+   "topic": "energy",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "READ",
+   "hypothesis": "The recorded ledger covers IT heat only; the 9 MW overhead and the desalination electricity lie outside its closure",
+   "prediction": "a full-boundary ledger closes once both are entered as electricity in and heat out, leaving net electricity unchanged",
+   "refuted_if": "the full-boundary ledger leaves a residual above 1e-6 of input, or net electricity changes",
+   "stage": "S3",
+   "claims": [
+    "CL-01",
+    "CL-07"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-13",
+   "topic": "temperature",
+   "evidence_class": "MODEL",
+   "basis": "READ",
+   "hypothesis": "In the configurations that return 24.0% and 35.0%, rejected heat is too cool for solvent regeneration or steam",
+   "prediction": "zero heat is available at or above 130 degC (120 degC plus the 10 K approach); the cycle sink is 35 degC and the gas-cooler inlet is below 130 degC",
+   "refuted_if": "any rejected heat at or above 130 degC in SiC-300 A or SiC-max A",
+   "stage": "S3",
+   "claims": [
+    "CL-07",
+    "CL-08"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-14",
+   "topic": "temperature",
+   "evidence_class": "MODEL",
+   "basis": "READ",
+   "hypothesis": "Electricity falls steeply once the remainder must serve a process",
+   "prediction": "at 300 degC supply: 12.1% with 120 degC regeneration, 8.9% with 150 degC steam, 4.0% with 200 degC, 0.5% with 250 degC, against 23.7% with an ambient sink",
+   "refuted_if": "an independent frontier differing by more than 0.3 point at any band",
+   "stage": "S3",
+   "claims": [
+    "CL-08"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-15",
+   "topic": "temperature",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "READ",
+   "hypothesis": "The headline maxima (35.0% electricity, all steam bands, 23,841 cubic metres a day) belong to mutually exclusive configurations",
+   "prediction": "no single configuration attains two of the three; the water maximum has zero cycle power and net electricity of -2.15 MW",
+   "refuted_if": "one valid configuration attaining two of them",
+   "stage": "S3",
+   "claims": [
+    "CL-07",
+    "CL-08",
+    "CL-09"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-16",
+   "topic": "temperature",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "READ",
+   "hypothesis": "The 300 degC class supplies process heat to 280 degC, short of the 300 degC band edge",
+   "prediction": "CK-E8-021 compares with the highest steam band (250 degC); compared with the band edge it fails for SiC-300 and holds for SiC-max",
+   "refuted_if": "SiC-300 reaches 300 degC under the registered loop drop and approach",
+   "stage": "S3",
+   "claims": [
+    "CL-11"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-17",
+   "topic": "matching",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "READ",
+   "hypothesis": "With heat demand set to whatever the integrated system emits, the purchased-energy comparison favours it at every relative computing efficiency e > 0",
+   "prediction": "integrated/today = 1.09/(1.09e + 1/0.857), below 1 for all e > 0 and tending to 0.934 as e tends to 0, where the facility is a resistive heater",
+   "refuted_if": "an e > 0 with a ratio of 1 or more",
+   "stage": "S4",
+   "claims": [
+    "CL-13"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-18",
+   "topic": "matching",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "READ",
+   "hypothesis": "With computation and heat demand both fixed, the comparison has a finite break-even efficiency",
+   "prediction": "direct heat: e* = 1.09/(1.09 + 1/0.857) = 0.483",
+   "refuted_if": "a different closed form or value",
+   "stage": "S4",
+   "claims": [
+    "CL-13"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-19",
+   "topic": "matching",
+   "evidence_class": "MODEL",
+   "basis": "READ",
+   "hypothesis": "The 52 to 54% figure is conditional on e = 1, an assumption that has no registry entry",
+   "prediction": "the saving varies with e under fixed demand and equals 51.7% (direct) and 54.2% (cascade) only at e = 1",
+   "refuted_if": "the saving is independent of e under fixed demand",
+   "stage": "S4",
+   "claims": [
+    "CL-13"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-20",
+   "topic": "matching",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "READ",
+   "hypothesis": "The percentage depends on counting a unit of electricity and a unit of gas as equal",
+   "prediction": "direct saving = (1/0.857)/(1.09x + 1/0.857) for a source-energy factor x: 51.7% at x = 1 and 30.0% at x = 2.5",
+   "refuted_if": "a different dependence on x",
+   "stage": "S4",
+   "claims": [
+    "CL-13"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-21",
+   "topic": "amortization",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "READ",
+   "hypothesis": "The 92% and 98% figures come almost entirely from sharing, which any facility can do",
+   "prediction": "a hyperscale facility computing once and sharing saves 90% and 98.0%; the energy site adds 2.2 and 0.4 points, a constant US$101M",
+   "refuted_if": "a decomposition differing by more than 0.1 point",
+   "stage": "S5",
+   "claims": [
+    "CL-02"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-22",
+   "topic": "amortization",
+   "evidence_class": "NUMERIC",
+   "basis": "READ",
+   "hypothesis": "On the registered sparse operator, conjugate gradients costs fewer FLOP per solve than the dataset methods at every level",
+   "prediction": "covariant PCG costs 1.8, 2.8, 3.9 and 4.9 times the FLOP of CG at levels 2 to 5 (5% share), so the stored spectrum has no break-even against CG; the archive itself reports the operator cost above which this reverses",
+   "refuted_if": "a level where the dataset method costs fewer FLOP than CG",
+   "stage": "S5",
+   "claims": [
+    "CL-05"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-23",
+   "topic": "amortization",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "READ",
+   "hypothesis": "The corpus price and the break-even count use different computations",
+   "prediction": "E9.1 prices 9n^3 full spectra; E9.5 repays a Lanczos partial spectrum; at n = 1e6 and a 5% share the ratio is 450",
+   "refuted_if": "a ratio outside 440 to 460",
+   "stage": "S5",
+   "claims": [
+    "CL-02",
+    "CL-05"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-24",
+   "topic": "amortization",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "READ",
+   "hypothesis": "Stored eigenvectors dominate the published volume of the deepest tier",
+   "prediction": "a 5% share at n = 1e6 needs about 50 EB against the 1.01 PB counted for eigenvalues",
+   "refuted_if": "a volume below 1 EB under the archive's stated share and precision",
+   "stage": "S5",
+   "claims": [
+    "CL-02",
+    "CL-05"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-25",
+   "topic": "dataset",
+   "evidence_class": "NUMERIC",
+   "basis": "BLIND",
+   "hypothesis": "The fitting advantage depends on the target",
+   "prediction": "for targets in the span of the degree-6 monomials, raw features give the lower error in every registered cell",
+   "refuted_if": "the dataset basis wins any such cell",
+   "stage": "S5",
+   "claims": [
+    "CL-04"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-26",
+   "topic": "dataset",
+   "evidence_class": "NUMERIC",
+   "basis": "BLIND",
+   "hypothesis": "The 0.17% precision covers the lowest 25 modes; accuracy degrades up the spectrum",
+   "prediction": "on the level-4 sphere, the median relative error of the top quarter of modes exceeds 10%",
+   "refuted_if": "a median at or below 10%",
+   "stage": "S5",
+   "claims": [
+    "CL-03"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-27",
+   "topic": "dataset",
+   "evidence_class": "NUMERIC",
+   "basis": "READ",
+   "hypothesis": "The learned filter costs less per query than the stored-basis model",
+   "prediction": "1.844e6 against 2.050e6 FLOP at 2,562 vertices",
+   "refuted_if": "a recount reversing the order",
+   "stage": "S5",
+   "claims": [
+    "CL-05"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-28",
+   "topic": "carbon",
+   "evidence_class": "SOURCE",
+   "basis": "READ",
+   "hypothesis": "The registry holds no emission factor for electricity; every CO2 figure counts gas alone",
+   "prediction": "zero such entries among 155",
+   "refuted_if": "an electricity emission factor used by any protocol",
+   "stage": "S6",
+   "claims": [
+    "CL-12",
+    "CL-14"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-29",
+   "topic": "carbon",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "READ",
+   "hypothesis": "At e = 1 with matched computation, gas-only accounting is exact for direct heat and conservative for the cascade",
+   "prediction": "grid terms cancel for direct heat; the cascade also avoids 0.1211g t per MWh of IT electricity at grid intensity g",
+   "refuted_if": "a residual grid term in the direct case at e = 1",
+   "stage": "S6",
+   "claims": [
+    "CL-14"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-30",
+   "topic": "carbon",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "READ",
+   "hypothesis": "If the computation is additional, the refinery case lowers emissions only on a sufficiently clean grid",
+   "prediction": "break-even grid intensity 0.166 t/MWh on the archive's 73 Mt basis and 0.194 t/MWh with boiler efficiency applied",
+   "refuted_if": "a break-even outside 0.16 to 0.20 t/MWh",
+   "stage": "S6",
+   "claims": [
+    "CL-12"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-31",
+   "topic": "carbon",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "READ",
+   "hypothesis": "With heat matched to supply, the carbon comparison has a break-even computing efficiency",
+   "prediction": "e* = 1 - 0.1938/g for grid intensity g in t/MWh",
+   "refuted_if": "a different closed form",
+   "stage": "S6",
+   "claims": [
+    "CL-14"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-32",
+   "topic": "carbon",
+   "evidence_class": "MODEL",
+   "basis": "READ",
+   "hypothesis": "The 73 Mt figure depends on the fate of refinery still gas",
+   "prediction": "65% of refinery fuel is recorded as Other, mainly still gas; avoided CO2 ranges from the full figure (displaced gas stays unburned) to that of purchased fuel alone (displaced still gas is burned elsewhere)",
+   "refuted_if": "the figure is invariant to that fate",
+   "stage": "S6",
+   "claims": [
+    "CL-12"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-33",
+   "topic": "provenance",
+   "evidence_class": "SOURCE",
+   "basis": "BLIND",
+   "hypothesis": "Each of the 71 BENCH values appears at its stated location in its source, to stated rounding",
+   "prediction": "71 of 71 SOURCE_MATCH",
+   "refuted_if": "any SOURCE_MISMATCH; unreachable sources are reported apart as SOURCE_UNAVAILABLE",
+   "stage": "S7",
+   "claims": [
+    "CL-17"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-34",
+   "topic": "provenance",
+   "evidence_class": "SOURCE",
+   "basis": "BLIND",
+   "hypothesis": "The refinery 1,380 TBtu entry has one basis, heat demand or fuel input",
+   "prediction": "the source settles it; E8 uses the value as heat (46 GW) and as fuel freed (41%)",
+   "refuted_if": "the source supports both uses for the same number",
+   "stage": "S7",
+   "claims": [
+    "CL-11",
+    "CL-12"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-35",
+   "topic": "provenance",
+   "evidence_class": "SOURCE",
+   "basis": "READ",
+   "hypothesis": "Two proposal values enter calculations",
+   "prediction": "post_t_low is read by E1 as a scan temperature; the 300 degC design point equals post_t_high under a DESIGN label",
+   "refuted_if": "neither value affects any protocol output",
+   "stage": "S7",
+   "claims": [
+    "CL-15"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-36",
+   "topic": "dimensions",
+   "evidence_class": "ALGEBRAIC",
+   "basis": "BLIND",
+   "hypothesis": "All registered conversions are dimensionally consistent",
+   "prediction": "DM-01 to DM-14 hold in an independent units calculation",
+   "refuted_if": "any inconsistent conversion",
+   "stage": "S3",
+   "claims": [],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-37",
+   "topic": "correspondence",
+   "evidence_class": "SOURCE",
+   "basis": "READ",
+   "hypothesis": "The archive contains computations and cited measurements, and no physical measurement made by the study",
+   "prediction": "zero records of a chip, cycle, exchanger, tower, desalination unit or facility measured by the study",
+   "refuted_if": "one such record",
+   "stage": "S8",
+   "claims": [
+    "CL-19"
+   ],
+   "status": "REGISTERED"
+  },
+  {
+   "id": "H-38",
+   "topic": "correspondence",
+   "evidence_class": "SOURCE",
+   "basis": "BLIND",
+   "hypothesis": "The SiC evidence supports survival at 500 degC and leaves accelerator-class computing efficiency open",
+   "prediction": "the cited demonstration reports circuits far below accelerator scale and gives no FLOP per joule comparable with e*",
+   "refuted_if": "the source supports e at or above 0.483 for accelerator-class logic",
+   "stage": "S8",
+   "claims": [
+    "CL-06",
+    "CL-13"
+   ],
+   "status": "REGISTERED"
+  }
+ ],
+ "adversarial_controls": [
+  {
+   "id": "N-1",
+   "fault": "one committed dataset entry altered before E2 runs",
+   "predicted_result": "missed by E2; caught by a pre-run checksum against the committed manifest"
+  },
+  {
+   "id": "N-2",
+   "fault": "singular preconditioner given to PCG at every level of E9.3",
+   "predicted_result": "missed by six production checks; caught by a convergence gate"
+  },
+  {
+   "id": "N-3",
+   "fault": "leakage switched off",
+   "predicted_result": "missed by CK-E4-001; caught by CK-E4-003"
+  },
+  {
+   "id": "N-4",
+   "fault": "relative computing efficiency e = 0.01 in E8.3",
+   "predicted_result": "missed by CK-E8-024 and CK-E8-028; caught by the fixed-demand comparison"
+  },
+  {
+   "id": "N-5",
+   "fault": "full 24.0% electricity and full process heat credited together",
+   "predicted_result": "caught by the temperature-resolved ledger"
+  },
+  {
+   "id": "N-6",
+   "fault": "process heat credited at 300 degC from the 300 degC class",
+   "predicted_result": "caught by the supply-return-approach test"
+  },
+  {
+   "id": "N-7",
+   "fault": "desalination electricity set to zero",
+   "predicted_result": "missed by the recorded closure; caught by the full-boundary ledger"
+  },
+  {
+   "id": "N-8",
+   "fault": "grid intensity omitted from an additional-computation carbon case",
+   "predicted_result": "caught by the carbon ledger schema, which requires g and a counterfactual"
+  },
+  {
+   "id": "N-9",
+   "fault": "corpus shared at the energy site and recomputed at hyperscale, reported as an effect of the energy site",
+   "predicted_result": "caught by the decomposition into sharing and siting"
+  },
+  {
+   "id": "N-10",
+   "fault": "break-even reported against gradient descent alone",
+   "predicted_result": "caught by the comparator rule, which requires the strongest registered method"
+  },
+  {
+   "id": "N-11",
+   "fault": "a BENCH value altered by 10% with its citation kept",
+   "predicted_result": "missed by the dependency protocol D; caught by source checking"
+  },
+  {
+   "id": "N-12",
+   "fault": "kBtu and MMBtu exchanged in the value-added conversion",
+   "predicted_result": "caught by the units calculation"
+  },
+  {
+   "id": "N-13",
+   "fault": "a MODEL figure labelled PHYSICAL",
+   "predicted_result": "caught by the evidence-class schema"
+  },
+  {
+   "id": "N-14",
+   "fault": "a check removed from a replay log, total line kept",
+   "predicted_result": "caught by the 454-name roster"
+  },
+  {
+   "id": "N-15",
+   "fault": "the independent cycle model given expander efficiency 1.6",
+   "predicted_result": "caught by its own Carnot and entropy tests"
+  },
+  {
+   "id": "N-16",
+   "fault": "an earlier sealed file or an upstream file altered",
+   "predicted_result": "caught by P-1"
+  }
+ ],
+ "positive_controls": [
+  {
+   "id": "P-1",
+   "control": "every path outside RLT-DC-001A/ equals the pinned base"
+  },
+  {
+   "id": "P-2",
+   "control": "the 12 committed dataset files match the committed manifest"
+  },
+  {
+   "id": "P-3",
+   "control": "the independent cycle model reproduces a published reference cycle before use"
+  },
+  {
+   "id": "P-4",
+   "control": "the amortization calculator reproduces the sign cases proved in RLT-RL-004B (H-25, H-25', H-25'')"
+  },
+  {
+   "id": "P-5",
+   "control": "the units calculation accepts a set of known-correct conversions"
+  },
+  {
+   "id": "P-6",
+   "control": "an unmodified replay yields 454 of 454 before any mutated run"
+  }
+ ],
+ "dimensional_checks": [
+  {
+   "id": "DM-01",
+   "quantity": "MMBtu to MWh",
+   "conversion": "1e6 x J/Btu / 3.6e9",
+   "location": "registry"
+  },
+  {
+   "id": "DM-02",
+   "quantity": "gas CO2 per MWh",
+   "conversion": "kg/MMBtu to t/MWh, HHV basis",
+   "location": "registry"
+  },
+  {
+   "id": "DM-03",
+   "quantity": "gas price per MWh",
+   "conversion": "USD/MMBtu to USD/MWh",
+   "location": "registry"
+  },
+  {
+   "id": "DM-04",
+   "quantity": "FLOP per joule",
+   "conversion": "(FLOP/s) / W with the sustained fraction",
+   "location": "registry"
+  },
+  {
+   "id": "DM-05",
+   "quantity": "area resistance to chip resistance",
+   "conversion": "K cm2/W / cm2 to K/W",
+   "location": "registry"
+  },
+  {
+   "id": "DM-06",
+   "quantity": "coolant limit",
+   "conversion": "degC - (K/W x W)",
+   "location": "registry"
+  },
+  {
+   "id": "DM-07",
+   "quantity": "ideal tower efficiency",
+   "conversion": "(m/s2 x m) / (J/kg/K x K), absolute temperature required",
+   "location": "E3, E5"
+  },
+  {
+   "id": "DM-08",
+   "quantity": "water output",
+   "conversion": "kg/s to m3/day",
+   "location": "E3"
+  },
+  {
+   "id": "DM-09",
+   "quantity": "desalination power",
+   "conversion": "kWh/m3 x m3/day to W",
+   "location": "E3"
+  },
+  {
+   "id": "DM-10",
+   "quantity": "site water use",
+   "conversion": "L/kWh x MW to m3/day",
+   "location": "E3, E7"
+  },
+  {
+   "id": "DM-11",
+   "quantity": "value added per MWh",
+   "conversion": "kBtu/USD to USD/MWh",
+   "location": "E8"
+  },
+  {
+   "id": "DM-12",
+   "quantity": "ethylene total",
+   "conversion": "Btu/lb x million lb to TBtu",
+   "location": "E8"
+  },
+  {
+   "id": "DM-13",
+   "quantity": "refinery heat to continuous power",
+   "conversion": "TBtu/yr to GW",
+   "location": "E8"
+  },
+  {
+   "id": "DM-14",
+   "quantity": "corpus energy and cost",
+   "conversion": "FLOP to J to MWh to USD",
+   "location": "E1, E9"
+  }
+ ],
+ "accepted_result_links": [
+  {
+   "id": "RL-1",
+   "accepted_result": "accounting identity T_a(R) - T_b(R) = dC - R ds, with its sign cases",
+   "source": "004B, PROOF (H-25, H-25', H-25'')",
+   "use_here": "R is the number of developers in E9.1 or solves in E9.5; the identity holds for any additive cost",
+   "boundary": "dollars and FLOP take the place of model charges; each is analysed in its own unit"
+  },
+  {
+   "id": "RL-2",
+   "accepted_result": "construction, storage and instantiation are charged separately",
+   "source": "004A and 004B, method",
+   "use_here": "spectrum computation, eigenvector storage and per-solve cost are charged separately",
+   "boundary": "the accepted cost values stay with their finite exchange"
+  },
+  {
+   "id": "RL-3",
+   "accepted_result": "the cheapest method changes with the comparator and with reuse",
+   "source": "004A findings; 004B H-16, INSTRUMENTED",
+   "use_here": "every break-even names the strongest registered comparator",
+   "boundary": "the accepted crossover counts (9 and 15) stay with their cells"
+  },
+  {
+   "id": "RL-4",
+   "accepted_result": "output agreement is certified before costs are compared",
+   "source": "004A condition",
+   "use_here": "solution error is matched before FLOP are compared, and computation is matched before energy is compared",
+   "boundary": "exact equality is replaced by a registered tolerance, since the arithmetic is floating point"
+  },
+  {
+   "id": "RL-5",
+   "accepted_result": "smallest, fastest to read and cheapest overall can be three different representations",
+   "source": "004B H-13, INSTRUMENTED",
+   "use_here": "the stored share is examined separately for storage, per-solve cost and total",
+   "boundary": "no prediction about the eigenbasis is taken from the finite result"
+  }
+ ],
+ "author_questions": [
+  {
+   "id": "AQ-1",
+   "question": "The manuscript file and its version, for claim locators",
+   "status": "OPEN_NOT_SENT"
+  },
+  {
+   "id": "AQ-2",
+   "question": "The intended meaning of the sentence joining 24.0 to 35.0% electricity with the remainder serving every steam band: one facility, or alternatives",
+   "status": "OPEN_NOT_SENT"
+  },
+  {
+   "id": "AQ-3",
+   "question": "The expected computing efficiency e of SiC logic relative to silicon, with its basis",
+   "status": "OPEN_NOT_SENT"
+  },
+  {
+   "id": "AQ-4",
+   "question": "Whether the 46 GW of refinery computation replaces existing computation or is additional",
+   "status": "OPEN_NOT_SENT"
+  },
+  {
+   "id": "AQ-5",
+   "question": "The number of developers expected to need the deepest tier, and the use of its full spectrum",
+   "status": "OPEN_NOT_SENT"
+  },
+  {
+   "id": "AQ-6",
+   "question": "The storage plan for eigenvectors of the stored share",
+   "status": "OPEN_NOT_SENT"
+  },
+  {
+   "id": "AQ-7",
+   "question": "The heat-or-fuel basis of the 1,380 TBtu figure and the intended fate of displaced still gas",
+   "status": "OPEN_NOT_SENT"
+  },
+  {
+   "id": "AQ-8",
+   "question": "The transport distance and heat-exchange losses expected between chip coolant and process",
+   "status": "OPEN_NOT_SENT"
+  }
+ ],
+ "stages": [
+  {
+   "id": "S0",
+   "name": "Freeze",
+   "output": "environment lock, manuscript hash, source list, 004A/004B pins",
+   "requires": "approval of this registration",
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "S1",
+   "name": "Replay",
+   "output": "454-name comparison in an isolated copy; numerical dataset comparison",
+   "requires": "S0",
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "S2",
+   "name": "Check and fault audit",
+   "output": "mutation runs; traced fault classes; controls N-1 to N-3, N-7, N-14",
+   "requires": "S1",
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "S3",
+   "name": "Energy, temperature, units",
+   "output": "independent cycle model; temperature-resolved ledger; full-boundary ledger; DM-01 to DM-14",
+   "requires": "S0",
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "S4",
+   "name": "Matched computation and heat",
+   "output": "two matching rules; e and source-energy sweeps; added comparators",
+   "requires": "S3",
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "S5",
+   "name": "Dataset amortization",
+   "output": "sharing and siting decomposition; comparator roster; storage; target dependence",
+   "requires": "S1",
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "S6",
+   "name": "Carbon",
+   "output": "counterfactual ledger with a sourced range of grid intensity",
+   "requires": "S3, S4, S7 carbon inputs",
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "S7",
+   "name": "Provenance",
+   "output": "71 benchmarks at source, priority A first",
+   "requires": "S0",
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "S8",
+   "name": "Model and measurement",
+   "output": "evidence class for every claim; the list of measurements that would test each physical link",
+   "requires": "S3 to S7",
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "S9",
+   "name": "Seal and developer results",
+   "output": "sealed candidate, results with every refutation kept",
+   "requires": "S1 to S8",
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "S10",
+   "name": "Independent VPS acceptance",
+   "output": "replay from the pinned candidate by the acceptor",
+   "requires": "S9 and separate approval",
+   "status": "NOT_STARTED"
+  }
+ ],
+ "limits": {
+  "per_protocol_wall_s": 3600,
+  "per_protocol_memory_gib": 8,
+  "developer_runtime_h": 8,
+  "evidence_cap_gb": 1,
+  "network": "dependency staging and source checking only",
+  "upstream_estimate": "E7 about fifteen minutes; the rest seconds to a few minutes (README.md)"
+ },
+ "exclusions": [
+  "changes to upstream files, RLT or RLT-RV",
+  "contact with the author",
+  "physical performance claims",
+  "P versus NP, continuum or Navier-Stokes conclusions",
+  "investment or siting advice"
+ ],
+ "executed_at_registration": false
+}

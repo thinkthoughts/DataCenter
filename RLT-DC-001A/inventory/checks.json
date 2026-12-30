@@ -1,0 +1,4558 @@
+{
+ "id": "RLT-DC-001A",
+ "base": "90de1511b6b640eaf462675131ba51e331ca5653",
+ "count": 454,
+ "classification": "static and provisional; tested at S2",
+ "class_counts": {
+  "NUMERICAL": 72,
+  "COMPARISON": 117,
+  "PHYSICAL_BOUND": 98,
+  "IDENTITY": 84,
+  "FAULT": 41,
+  "LEDGER": 23,
+  "COHERENCE": 16,
+  "DUPLICATE": 3
+ },
+ "checks": [
+  {
+   "id": "CK-E1-001",
+   "protocol": "E1",
+   "name": "E1.1 operator symmetric (self-adjoint)",
+   "recorded_detail": "0.0e+00",
+   "recorded_verdict": "PASS",
+   "log_line": 57,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-002",
+   "protocol": "E1",
+   "name": "E1.1 operator positive semidefinite",
+   "recorded_detail": "min -9.03e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 58,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-003",
+   "protocol": "E1",
+   "name": "E1.1 kernel is the constants (lambda_0 = 0)",
+   "recorded_detail": "-9.03e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 59,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-004",
+   "protocol": "E1",
+   "name": "E1.1 operator annihilates constants",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 60,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-005",
+   "protocol": "E1",
+   "name": "E1.1 multiplicity 2l+1 = 3 recovered for l = 1",
+   "recorded_detail": "spread 0.0000, gap 1.996",
+   "recorded_verdict": "PASS",
+   "log_line": 61,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-006",
+   "protocol": "E1",
+   "name": "E1.1 multiplicity 2l+1 = 5 recovered for l = 2",
+   "recorded_detail": "spread 0.0000, gap 0.994",
+   "recorded_verdict": "PASS",
+   "log_line": 62,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-007",
+   "protocol": "E1",
+   "name": "E1.1 multiplicity 2l+1 = 7 recovered for l = 3",
+   "recorded_detail": "spread 0.0002, gap 0.659",
+   "recorded_verdict": "PASS",
+   "log_line": 63,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-008",
+   "protocol": "E1",
+   "name": "E1.1 multiplicity 2l+1 = 9 recovered for l = 4",
+   "recorded_detail": "spread 0.0005, gap 0.488",
+   "recorded_verdict": "PASS",
+   "log_line": 64,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-009",
+   "protocol": "E1",
+   "name": "E1.1 eigenvalue l = 1 converges under refinement",
+   "recorded_detail": "0.0000 > 0.0000 > 0.0000",
+   "recorded_verdict": "PASS",
+   "log_line": 65,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-010",
+   "protocol": "E1",
+   "name": "E1.1 eigenvalue l = 2 converges under refinement",
+   "recorded_detail": "0.0226 > 0.0057 > 0.0014",
+   "recorded_verdict": "PASS",
+   "log_line": 66,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-011",
+   "protocol": "E1",
+   "name": "E1.1 eigenvalue l = 3 converges under refinement",
+   "recorded_detail": "0.0557 > 0.0142 > 0.0036",
+   "recorded_verdict": "PASS",
+   "log_line": 67,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-012",
+   "protocol": "E1",
+   "name": "E1.1 eigenvalue l = 4 converges under refinement",
+   "recorded_detail": "0.0988 > 0.0254 > 0.0064",
+   "recorded_verdict": "PASS",
+   "log_line": 68,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-013",
+   "protocol": "E1",
+   "name": "E1.1 heat kernel conserves heat (integral = 1)",
+   "recorded_detail": "3.0e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 69,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-014",
+   "protocol": "E1",
+   "name": "E1.1 heat kernel symmetric and positive",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 70,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-015",
+   "protocol": "E1",
+   "name": "E1.2 sparse operator application is memory-bound on the reference chip",
+   "recorded_detail": "0.135 < 20.0",
+   "recorded_verdict": "PASS",
+   "log_line": 71,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-016",
+   "protocol": "E1",
+   "name": "E1.2 spectral transform of 1000 fields (dense) is compute-bound on the reference chip",
+   "recorded_detail": "104.6 > 20.0",
+   "recorded_verdict": "PASS",
+   "log_line": 72,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-017",
+   "protocol": "E1",
+   "name": "E1.2 heat kernel from 1000 modes (dense) is compute-bound on the reference chip",
+   "recorded_detail": "140.4 > 20.0",
+   "recorded_verdict": "PASS",
+   "log_line": 73,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-018",
+   "protocol": "E1",
+   "name": "E1.2 full spectrum, 2562 vertices (dense) is compute-bound on the reference chip",
+   "recorded_detail": "45.0 > 20.0",
+   "recorded_verdict": "PASS",
+   "log_line": 74,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-019",
+   "protocol": "E1",
+   "name": "E1.3 SiC at its junction limit leaks like Si at room temperature or below",
+   "recorded_detail": "9.9 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 75,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-020",
+   "protocol": "E1",
+   "name": "E1.3 Si at 40 degC coolant: junction within limit",
+   "recorded_detail": "Tj 100.00 <= 100.0",
+   "recorded_verdict": "PASS",
+   "log_line": 76,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-021",
+   "protocol": "E1",
+   "name": "E1.3 Si at 40 degC coolant: energy closes (heat = power drawn)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 77,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-022",
+   "protocol": "E1",
+   "name": "E1.3 Si at 65 degC coolant: junction within limit",
+   "recorded_detail": "Tj 100.00 <= 100.0",
+   "recorded_verdict": "PASS",
+   "log_line": 78,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-023",
+   "protocol": "E1",
+   "name": "E1.3 Si at 65 degC coolant: energy closes (heat = power drawn)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 79,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-024",
+   "protocol": "E1",
+   "name": "E1.3 Si at 80 degC coolant: junction within limit",
+   "recorded_detail": "Tj 100.00 <= 100.0",
+   "recorded_verdict": "PASS",
+   "log_line": 80,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-025",
+   "protocol": "E1",
+   "name": "E1.3 Si at 80 degC coolant: energy closes (heat = power drawn)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 81,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-026",
+   "protocol": "E1",
+   "name": "E1.3 SiC (4H) at 40 degC coolant: junction within limit",
+   "recorded_detail": "Tj 500.00 <= 500.0",
+   "recorded_verdict": "PASS",
+   "log_line": 82,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-027",
+   "protocol": "E1",
+   "name": "E1.3 SiC (4H) at 40 degC coolant: energy closes (heat = power drawn)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 83,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-028",
+   "protocol": "E1",
+   "name": "E1.3 SiC (4H) at 65 degC coolant: junction within limit",
+   "recorded_detail": "Tj 500.00 <= 500.0",
+   "recorded_verdict": "PASS",
+   "log_line": 84,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-029",
+   "protocol": "E1",
+   "name": "E1.3 SiC (4H) at 65 degC coolant: energy closes (heat = power drawn)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 85,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-030",
+   "protocol": "E1",
+   "name": "E1.3 SiC (4H) at 80 degC coolant: junction within limit",
+   "recorded_detail": "Tj 500.00 <= 500.0",
+   "recorded_verdict": "PASS",
+   "log_line": 86,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-031",
+   "protocol": "E1",
+   "name": "E1.3 SiC (4H) at 80 degC coolant: energy closes (heat = power drawn)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 87,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-032",
+   "protocol": "E1",
+   "name": "E1.3 SiC (4H) at 120 degC coolant: junction within limit",
+   "recorded_detail": "Tj 500.00 <= 500.0",
+   "recorded_verdict": "PASS",
+   "log_line": 88,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-033",
+   "protocol": "E1",
+   "name": "E1.3 SiC (4H) at 120 degC coolant: energy closes (heat = power drawn)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 89,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-034",
+   "protocol": "E1",
+   "name": "E1.3 SiC (4H) at 300 degC coolant: junction within limit",
+   "recorded_detail": "Tj 500.00 <= 500.0",
+   "recorded_verdict": "PASS",
+   "log_line": 90,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-035",
+   "protocol": "E1",
+   "name": "E1.3 SiC (4H) at 300 degC coolant: energy closes (heat = power drawn)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 91,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-036",
+   "protocol": "E1",
+   "name": "E1.3 SiC (4H) at 465 degC coolant: junction within limit",
+   "recorded_detail": "Tj 500.00 <= 500.0",
+   "recorded_verdict": "PASS",
+   "log_line": 92,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-037",
+   "protocol": "E1",
+   "name": "E1.3 SiC (4H) at 465 degC coolant: energy closes (heat = power drawn)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 93,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-038",
+   "protocol": "E1",
+   "name": "E1.3 silicon driven past its limit enters thermal runaway or exceeds Tj",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 94,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-039",
+   "protocol": "E1",
+   "name": "E1.3 silicon at the post's 80 degC coolant cannot carry its full design power",
+   "recorded_detail": "400 W",
+   "recorded_verdict": "PASS",
+   "log_line": 95,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-040",
+   "protocol": "E1",
+   "name": "E1.3 SiC at its design coolant carries more heat per chip than Si at the coolest scan point",
+   "recorded_detail": "4000 vs 1200 W",
+   "recorded_verdict": "PASS",
+   "log_line": 96,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-041",
+   "protocol": "E1",
+   "name": "E1.3 SiC at its hottest coolant still carries the full design power",
+   "recorded_detail": "700 W",
+   "recorded_verdict": "PASS",
+   "log_line": 97,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-042",
+   "protocol": "E1",
+   "name": "E1.3 silicon leakage share rises with coolant temperature",
+   "recorded_detail": "0.193 < 0.579",
+   "recorded_verdict": "PASS",
+   "log_line": 98,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-043",
+   "protocol": "E1",
+   "name": "E1.4 corpus total equals the sum of its benchmarked parts",
+   "recorded_detail": "1261300",
+   "recorded_verdict": "PASS",
+   "log_line": 99,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-044",
+   "protocol": "E1",
+   "name": "E1.4 heat budget grows monotonically with depth of computation",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 100,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-045",
+   "protocol": "E1",
+   "name": "E1.4 full-spectrum families keep a 100 MW furnace saturated for over a year",
+   "recorded_detail": "5.67 furnace-years",
+   "recorded_verdict": "PASS",
+   "log_line": 101,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-046",
+   "protocol": "E1",
+   "name": "E1.4 partial spectra alone cannot keep a 100 MW furnace saturated for a day",
+   "recorded_detail": "1.85e-06 days",
+   "recorded_verdict": "PASS",
+   "log_line": 102,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-047",
+   "protocol": "E1",
+   "name": "E1.4 the published eigenvalue spectra of the T5 corpus fit in petabytes",
+   "recorded_detail": "1.01 PB",
+   "recorded_verdict": "PASS",
+   "log_line": 103,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-048",
+   "protocol": "E1",
+   "name": "E1.5 fault caught: ellipsoid presented as a sphere (multiplicity check breaks)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 104,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-049",
+   "protocol": "E1",
+   "name": "E1.5 fault caught: heat kernel without mass weighting (heat not conserved)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 105,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-050",
+   "protocol": "E1",
+   "name": "E1.5 fault caught: negative thermal resistance (junction below coolant)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 106,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-051",
+   "protocol": "E1",
+   "name": "E1.5 fault caught: bandgap sign reversed (leakage falls with heat)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 107,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E1-052",
+   "protocol": "E1",
+   "name": "E1.5 fault caught: full spectrum costed at n^2 instead of n^3 (tier order breaks)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 108,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-001",
+   "protocol": "E2",
+   "name": "E2a quad_0.00: eigen-residual and M-orthonormality",
+   "recorded_detail": "res 2.8e-16, orth 1.3e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 50,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-002",
+   "protocol": "E2",
+   "name": "E2a quad_0.00: constant mode at lambda = 0",
+   "recorded_detail": "-4.9e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 51,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-003",
+   "protocol": "E2",
+   "name": "E2a quad_0.00: heat-kernel signature integrates to the heat trace",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 52,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-004",
+   "protocol": "E2",
+   "name": "E2a quad_0.04: eigen-residual and M-orthonormality",
+   "recorded_detail": "res 1.4e-16, orth 6.8e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 53,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-005",
+   "protocol": "E2",
+   "name": "E2a quad_0.04: constant mode at lambda = 0",
+   "recorded_detail": "2.3e-13",
+   "recorded_verdict": "PASS",
+   "log_line": 54,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-006",
+   "protocol": "E2",
+   "name": "E2a quad_0.04: heat-kernel signature integrates to the heat trace",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 55,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-007",
+   "protocol": "E2",
+   "name": "E2a quad_0.08: eigen-residual and M-orthonormality",
+   "recorded_detail": "res 1.3e-16, orth 5.1e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 56,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-008",
+   "protocol": "E2",
+   "name": "E2a quad_0.08: constant mode at lambda = 0",
+   "recorded_detail": "-6.7e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 57,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-009",
+   "protocol": "E2",
+   "name": "E2a quad_0.08: heat-kernel signature integrates to the heat trace",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 58,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-010",
+   "protocol": "E2",
+   "name": "E2a quad_0.12: eigen-residual and M-orthonormality",
+   "recorded_detail": "res 1.2e-16, orth 5.3e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 59,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-011",
+   "protocol": "E2",
+   "name": "E2a quad_0.12: constant mode at lambda = 0",
+   "recorded_detail": "6.1e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 60,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-012",
+   "protocol": "E2",
+   "name": "E2a quad_0.12: heat-kernel signature integrates to the heat trace",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 61,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-013",
+   "protocol": "E2",
+   "name": "E2a quad_0.16: eigen-residual and M-orthonormality",
+   "recorded_detail": "res 1.5e-16, orth 5.5e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 62,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-014",
+   "protocol": "E2",
+   "name": "E2a quad_0.16: constant mode at lambda = 0",
+   "recorded_detail": "4.0e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 63,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-015",
+   "protocol": "E2",
+   "name": "E2a quad_0.16: heat-kernel signature integrates to the heat trace",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 64,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-016",
+   "protocol": "E2",
+   "name": "E2a quad_0.20: eigen-residual and M-orthonormality",
+   "recorded_detail": "res 1.4e-16, orth 9.1e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 65,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-017",
+   "protocol": "E2",
+   "name": "E2a quad_0.20: constant mode at lambda = 0",
+   "recorded_detail": "-3.7e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 66,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-018",
+   "protocol": "E2",
+   "name": "E2a quad_0.20: heat-kernel signature integrates to the heat trace",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 67,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-019",
+   "protocol": "E2",
+   "name": "E2a quad_0.24: eigen-residual and M-orthonormality",
+   "recorded_detail": "res 1.4e-16, orth 2.8e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 68,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-020",
+   "protocol": "E2",
+   "name": "E2a quad_0.24: constant mode at lambda = 0",
+   "recorded_detail": "4.4e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 69,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-021",
+   "protocol": "E2",
+   "name": "E2a quad_0.24: heat-kernel signature integrates to the heat trace",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 70,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-022",
+   "protocol": "E2",
+   "name": "E2a quad_0.28: eigen-residual and M-orthonormality",
+   "recorded_detail": "res 1.7e-16, orth 6.6e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 71,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-023",
+   "protocol": "E2",
+   "name": "E2a quad_0.28: constant mode at lambda = 0",
+   "recorded_detail": "6.8e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 72,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-024",
+   "protocol": "E2",
+   "name": "E2a quad_0.28: heat-kernel signature integrates to the heat trace",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 73,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-025",
+   "protocol": "E2",
+   "name": "E2a quad_0.32: eigen-residual and M-orthonormality",
+   "recorded_detail": "res 2.1e-16, orth 6.7e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 74,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-026",
+   "protocol": "E2",
+   "name": "E2a quad_0.32: constant mode at lambda = 0",
+   "recorded_detail": "4.5e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 75,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-027",
+   "protocol": "E2",
+   "name": "E2a quad_0.32: heat-kernel signature integrates to the heat trace",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 76,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-028",
+   "protocol": "E2",
+   "name": "E2a xy_0.20: eigen-residual and M-orthonormality",
+   "recorded_detail": "res 1.4e-16, orth 4.7e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 77,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-029",
+   "protocol": "E2",
+   "name": "E2a xy_0.20: constant mode at lambda = 0",
+   "recorded_detail": "4.0e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 78,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-030",
+   "protocol": "E2",
+   "name": "E2a xy_0.20: heat-kernel signature integrates to the heat trace",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 79,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-031",
+   "protocol": "E2",
+   "name": "E2a xz_0.20: eigen-residual and M-orthonormality",
+   "recorded_detail": "res 1.3e-16, orth 2.6e-13",
+   "recorded_verdict": "PASS",
+   "log_line": 80,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-032",
+   "protocol": "E2",
+   "name": "E2a xz_0.20: constant mode at lambda = 0",
+   "recorded_detail": "6.1e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 81,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-033",
+   "protocol": "E2",
+   "name": "E2a xz_0.20: heat-kernel signature integrates to the heat trace",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 82,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-034",
+   "protocol": "E2",
+   "name": "E2a z3_0.20: eigen-residual and M-orthonormality",
+   "recorded_detail": "res 1.1e-16, orth 1.3e-12",
+   "recorded_verdict": "PASS",
+   "log_line": 83,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-035",
+   "protocol": "E2",
+   "name": "E2a z3_0.20: constant mode at lambda = 0",
+   "recorded_detail": "2.3e-14",
+   "recorded_verdict": "PASS",
+   "log_line": 84,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-036",
+   "protocol": "E2",
+   "name": "E2a z3_0.20: heat-kernel signature integrates to the heat trace",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 85,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-037",
+   "protocol": "E2",
+   "name": "E2a quad_0.00: checksum verifies against manifest",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 86,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-038",
+   "protocol": "E2",
+   "name": "E2a quad_0.04: checksum verifies against manifest",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 87,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-039",
+   "protocol": "E2",
+   "name": "E2a quad_0.08: checksum verifies against manifest",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 88,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-040",
+   "protocol": "E2",
+   "name": "E2a quad_0.12: checksum verifies against manifest",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 89,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-041",
+   "protocol": "E2",
+   "name": "E2a quad_0.16: checksum verifies against manifest",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 90,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-042",
+   "protocol": "E2",
+   "name": "E2a quad_0.20: checksum verifies against manifest",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 91,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-043",
+   "protocol": "E2",
+   "name": "E2a quad_0.24: checksum verifies against manifest",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 92,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-044",
+   "protocol": "E2",
+   "name": "E2a quad_0.28: checksum verifies against manifest",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 93,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-045",
+   "protocol": "E2",
+   "name": "E2a quad_0.32: checksum verifies against manifest",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 94,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-046",
+   "protocol": "E2",
+   "name": "E2a xy_0.20: checksum verifies against manifest",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 95,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-047",
+   "protocol": "E2",
+   "name": "E2a xz_0.20: checksum verifies against manifest",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 96,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-048",
+   "protocol": "E2",
+   "name": "E2a z3_0.20: checksum verifies against manifest",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 97,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-049",
+   "protocol": "E2",
+   "name": "E2a sphere entry matches exact eigenvalue l(l+1) = 2",
+   "recorded_detail": "2.0000",
+   "recorded_verdict": "PASS",
+   "log_line": 98,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-050",
+   "protocol": "E2",
+   "name": "E2a sphere entry matches exact eigenvalue l(l+1) = 6",
+   "recorded_detail": "5.9915",
+   "recorded_verdict": "PASS",
+   "log_line": 99,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-051",
+   "protocol": "E2",
+   "name": "E2a sphere entry matches exact eigenvalue l(l+1) = 12",
+   "recorded_detail": "11.9573",
+   "recorded_verdict": "PASS",
+   "log_line": 100,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-052",
+   "protocol": "E2",
+   "name": "E2a sphere entry matches exact eigenvalue l(l+1) = 20",
+   "recorded_detail": "19.8720",
+   "recorded_verdict": "PASS",
+   "log_line": 101,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-053",
+   "protocol": "E2",
+   "name": "E2b (1) reduced-order model within 1e-3 of the exact solution on every surface",
+   "recorded_detail": "2.73e-05",
+   "recorded_verdict": "PASS",
+   "log_line": 102,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-054",
+   "protocol": "E2",
+   "name": "E2b (1) reduced-order query is cheaper and more accurate than the full solve",
+   "recorded_detail": "10.9x fewer FLOP",
+   "recorded_verdict": "PASS",
+   "log_line": 103,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-055",
+   "protocol": "E2",
+   "name": "E2b (2) learned filter generalises to unseen surfaces within 1e-3",
+   "recorded_detail": "1.24e-07",
+   "recorded_verdict": "PASS",
+   "log_line": 104,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-056",
+   "protocol": "E2",
+   "name": "E2b (3) regressor predicts unseen spectra within 0.5%",
+   "recorded_detail": "1.62e-04",
+   "recorded_verdict": "PASS",
+   "log_line": 105,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-057",
+   "protocol": "E2",
+   "name": "E2c every correct continuum answer accepted",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 106,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-058",
+   "protocol": "E2",
+   "name": "E2c every correct dataset-exact answer accepted",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 107,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-059",
+   "protocol": "E2",
+   "name": "E2c dataset-exact questions reject every error of 0.5% or more",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 108,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-060",
+   "protocol": "E2",
+   "name": "E2c continuum questions reject every 20% error",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 109,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-061",
+   "protocol": "E2",
+   "name": "E2c higher resolution tightens continuum verification for every l >= 2",
+   "recorded_detail": "l=2 1.28%->0.32%; l=3 3.19%->0.80%; l=4 9.45%->1.44%",
+   "recorded_verdict": "PASS",
+   "log_line": 110,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-062",
+   "protocol": "E2",
+   "name": "E2c exact value 2 lies within the dataset tolerance (l = 1)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 111,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-063",
+   "protocol": "E2",
+   "name": "E2c exact value 6 lies within the dataset tolerance (l = 2)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 112,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-064",
+   "protocol": "E2",
+   "name": "E2c exact value 12 lies within the dataset tolerance (l = 3)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 113,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-065",
+   "protocol": "E2",
+   "name": "E2c exact value 20 lies within the dataset tolerance (l = 4)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 114,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-066",
+   "protocol": "E2",
+   "name": "E2c multiplicity claim 'l = 1 has multiplicity 2' rejected",
+   "recorded_detail": "dataset multiplicity 3",
+   "recorded_verdict": "PASS",
+   "log_line": 115,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-067",
+   "protocol": "E2",
+   "name": "E2d break-even is finite and positive",
+   "recorded_detail": "7444",
+   "recorded_verdict": "PASS",
+   "log_line": 116,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-068",
+   "protocol": "E2",
+   "name": "E2e both descents converge to the exact minimiser",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 117,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-069",
+   "protocol": "E2",
+   "name": "E2e covariant descent uses fewer downstream FLOP than flat descent",
+   "recorded_detail": "2.3x",
+   "recorded_verdict": "PASS",
+   "log_line": 118,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-070",
+   "protocol": "E2",
+   "name": "E2e upstream geometry reduces the condition number by over 100x",
+   "recorded_detail": "124x",
+   "recorded_verdict": "PASS",
+   "log_line": 119,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-071",
+   "protocol": "E2",
+   "name": "E2f fault caught: one byte altered in a dataset entry",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 120,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-072",
+   "protocol": "E2",
+   "name": "E2f fault caught: eigen-data stored under the wrong surface",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 121,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-073",
+   "protocol": "E2",
+   "name": "E2f fault caught: reduced-order model truncated to 5 modes",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 122,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-074",
+   "protocol": "E2",
+   "name": "E2f fault caught: verifier tolerance loosened to 10%",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 123,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E2-075",
+   "protocol": "E2",
+   "name": "E2f fault caught: flat descent with step 2.2/lambda_max",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 124,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-001",
+   "protocol": "E3",
+   "name": "E3.1 post figure reproduced: Carnot ceiling at the low temperature",
+   "recorded_detail": "0.1557",
+   "recorded_verdict": "PASS",
+   "log_line": 77,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-002",
+   "protocol": "E3",
+   "name": "E3.1 post figure reproduced: Carnot ceiling at the high temperature",
+   "recorded_detail": "0.4798",
+   "recorded_verdict": "PASS",
+   "log_line": 78,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-003",
+   "protocol": "E3",
+   "name": "E3.1 post figure reproduced: recovery at the low temperature",
+   "recorded_detail": "0.0541",
+   "recorded_verdict": "PASS",
+   "log_line": 79,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-004",
+   "protocol": "E3",
+   "name": "E3.1 post figure met or exceeded: ORC at the high temperature",
+   "recorded_detail": "0.2301",
+   "recorded_verdict": "PASS",
+   "log_line": 80,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-005",
+   "protocol": "E3",
+   "name": "E3.1 post figure reproduced: about four times the recovered energy",
+   "recorded_detail": "4.30",
+   "recorded_verdict": "PASS",
+   "log_line": 81,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-006",
+   "protocol": "E3",
+   "name": "E3.1 post figure located: the chimney law gives it at a derived tower height",
+   "recorded_detail": "596 m",
+   "recorded_verdict": "PASS",
+   "log_line": 82,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-007",
+   "protocol": "E3",
+   "name": "E3.5 tower efficiency scales linearly with height",
+   "recorded_detail": "ratio 5.000000",
+   "recorded_verdict": "PASS",
+   "log_line": 83,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-008",
+   "protocol": "E3",
+   "name": "E3.2/3 Si A: cycle energy closure",
+   "recorded_detail": "0.0e+00",
+   "recorded_verdict": "PASS",
+   "log_line": 84,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-009",
+   "protocol": "E3",
+   "name": "E3.2/3 Si A: cycle below Carnot",
+   "recorded_detail": "eta 0.0270 < 0.0750",
+   "recorded_verdict": "PASS",
+   "log_line": 85,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-010",
+   "protocol": "E3",
+   "name": "E3.2/3 Si A: cycle entropy generation >= 0",
+   "recorded_detail": "6.621e+01 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 86,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-011",
+   "protocol": "E3",
+   "name": "E3.2/3 Si A: pump entropy rise >= 0 (adiabatic)",
+   "recorded_detail": "6.900e-02 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 87,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-012",
+   "protocol": "E3",
+   "name": "E3.2/3 Si A: expander entropy rise >= 0 (adiabatic)",
+   "recorded_detail": "2.464e+01 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 88,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-013",
+   "protocol": "E3",
+   "name": "E3.2/3 Si A: recuperator pinch >= minimum",
+   "recorded_detail": "5.00 K",
+   "recorded_verdict": "PASS",
+   "log_line": 89,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-014",
+   "protocol": "E3",
+   "name": "E3.2/3 Si A: tower below ideal bound g.H/(cp.T0)",
+   "recorded_detail": "0.00336 <= 0.00654",
+   "recorded_verdict": "PASS",
+   "log_line": 90,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-015",
+   "protocol": "E3",
+   "name": "E3.2/3 Si A: facility energy closure",
+   "recorded_detail": "0.00e+00 W",
+   "recorded_verdict": "PASS",
+   "log_line": 91,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-016",
+   "protocol": "E3",
+   "name": "E3.2/3 Si A: cascade only adds",
+   "recorded_detail": "0.0302 >= 0.0270",
+   "recorded_verdict": "PASS",
+   "log_line": 92,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-017",
+   "protocol": "E3",
+   "name": "E3.2/3 Si C: MED energy closure",
+   "recorded_detail": "-1.49e-08 W",
+   "recorded_verdict": "PASS",
+   "log_line": 93,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-018",
+   "protocol": "E3",
+   "name": "E3.2/3 Si C: MED GOR below number of effects",
+   "recorded_detail": "GOR 4.33, N 5",
+   "recorded_verdict": "PASS",
+   "log_line": 94,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-019",
+   "protocol": "E3",
+   "name": "E3.2/3 Si C: tower below ideal bound g.H/(cp.T0)",
+   "recorded_detail": "0.00336 <= 0.00654",
+   "recorded_verdict": "PASS",
+   "log_line": 95,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-020",
+   "protocol": "E3",
+   "name": "E3.2/3 Si C: facility energy closure",
+   "recorded_detail": "0.00e+00 W",
+   "recorded_verdict": "PASS",
+   "log_line": 96,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-021",
+   "protocol": "E3",
+   "name": "E3.2/3 Si C: cascade only adds",
+   "recorded_detail": "0.0034 >= 0.0000",
+   "recorded_verdict": "PASS",
+   "log_line": 97,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-022",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 A: cycle energy closure",
+   "recorded_detail": "0.0e+00",
+   "recorded_verdict": "PASS",
+   "log_line": 98,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-023",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 A: cycle below Carnot",
+   "recorded_detail": "eta 0.2373 < 0.4576",
+   "recorded_verdict": "PASS",
+   "log_line": 99,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-024",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 A: cycle entropy generation >= 0",
+   "recorded_detail": "1.303e+02 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 100,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-025",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 A: compressor entropy rise >= 0 (adiabatic)",
+   "recorded_detail": "9.953e+00 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 101,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-026",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 A: turbine entropy rise >= 0 (adiabatic)",
+   "recorded_detail": "1.846e+01 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 102,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-027",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 A: recuperator pinch >= minimum",
+   "recorded_detail": "5.00 K",
+   "recorded_verdict": "PASS",
+   "log_line": 103,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-028",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 A: tower below ideal bound g.H/(cp.T0)",
+   "recorded_detail": "0.00336 <= 0.00654",
+   "recorded_verdict": "PASS",
+   "log_line": 104,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-029",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 A: facility energy closure",
+   "recorded_detail": "0.00e+00 W",
+   "recorded_verdict": "PASS",
+   "log_line": 105,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-030",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 A: cascade only adds",
+   "recorded_detail": "0.2399 >= 0.2373",
+   "recorded_verdict": "PASS",
+   "log_line": 106,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-031",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 B: cycle energy closure",
+   "recorded_detail": "0.0e+00",
+   "recorded_verdict": "PASS",
+   "log_line": 107,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-032",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 B: cycle below Carnot",
+   "recorded_detail": "eta 0.2373 < 0.4576",
+   "recorded_verdict": "PASS",
+   "log_line": 108,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-033",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 B: cycle entropy generation >= 0",
+   "recorded_detail": "1.303e+02 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 109,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-034",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 B: compressor entropy rise >= 0 (adiabatic)",
+   "recorded_detail": "9.953e+00 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 110,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-035",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 B: turbine entropy rise >= 0 (adiabatic)",
+   "recorded_detail": "1.846e+01 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 111,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-036",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 B: recuperator pinch >= minimum",
+   "recorded_detail": "5.00 K",
+   "recorded_verdict": "PASS",
+   "log_line": 112,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-037",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 B: MED energy closure",
+   "recorded_detail": "-7.45e-09 W",
+   "recorded_verdict": "PASS",
+   "log_line": 113,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-038",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 B: MED GOR below number of effects",
+   "recorded_detail": "GOR 6.43, N 9",
+   "recorded_verdict": "PASS",
+   "log_line": 114,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-039",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 B: tower below ideal bound g.H/(cp.T0)",
+   "recorded_detail": "0.00336 <= 0.00654",
+   "recorded_verdict": "PASS",
+   "log_line": 115,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-040",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 B: facility energy closure",
+   "recorded_detail": "0.00e+00 W",
+   "recorded_verdict": "PASS",
+   "log_line": 116,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-041",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 B: cascade only adds",
+   "recorded_detail": "0.2399 >= 0.2373",
+   "recorded_verdict": "PASS",
+   "log_line": 117,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-042",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 C: MED energy closure",
+   "recorded_detail": "-1.49e-08 W",
+   "recorded_verdict": "PASS",
+   "log_line": 118,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-043",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 C: MED GOR below number of effects",
+   "recorded_detail": "GOR 6.43, N 9",
+   "recorded_verdict": "PASS",
+   "log_line": 119,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-044",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 C: tower below ideal bound g.H/(cp.T0)",
+   "recorded_detail": "0.00336 <= 0.00654",
+   "recorded_verdict": "PASS",
+   "log_line": 120,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-045",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 C: facility energy closure",
+   "recorded_detail": "0.00e+00 W",
+   "recorded_verdict": "PASS",
+   "log_line": 121,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-046",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-300 C: cascade only adds",
+   "recorded_detail": "0.0034 >= 0.0000",
+   "recorded_verdict": "PASS",
+   "log_line": 122,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-047",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max A: cycle energy closure",
+   "recorded_detail": "0.0e+00",
+   "recorded_verdict": "PASS",
+   "log_line": 123,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-048",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max A: cycle below Carnot",
+   "recorded_detail": "eta 0.3479 < 0.5797",
+   "recorded_verdict": "PASS",
+   "log_line": 124,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-049",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max A: cycle entropy generation >= 0",
+   "recorded_detail": "1.604e+02 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 125,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-050",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max A: compressor entropy rise >= 0 (adiabatic)",
+   "recorded_detail": "9.953e+00 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 126,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-051",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max A: turbine entropy rise >= 0 (adiabatic)",
+   "recorded_detail": "1.952e+01 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 127,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-052",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max A: recuperator pinch >= minimum",
+   "recorded_detail": "5.00 K",
+   "recorded_verdict": "PASS",
+   "log_line": 128,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-053",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max A: tower below ideal bound g.H/(cp.T0)",
+   "recorded_detail": "0.00336 <= 0.00654",
+   "recorded_verdict": "PASS",
+   "log_line": 129,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-054",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max A: facility energy closure",
+   "recorded_detail": "0.00e+00 W",
+   "recorded_verdict": "PASS",
+   "log_line": 130,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-055",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max A: cascade only adds",
+   "recorded_detail": "0.3500 >= 0.3479",
+   "recorded_verdict": "PASS",
+   "log_line": 131,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-056",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max B: cycle energy closure",
+   "recorded_detail": "0.0e+00",
+   "recorded_verdict": "PASS",
+   "log_line": 132,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-057",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max B: cycle below Carnot",
+   "recorded_detail": "eta 0.3479 < 0.5797",
+   "recorded_verdict": "PASS",
+   "log_line": 133,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-058",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max B: cycle entropy generation >= 0",
+   "recorded_detail": "1.604e+02 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 134,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-059",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max B: compressor entropy rise >= 0 (adiabatic)",
+   "recorded_detail": "9.953e+00 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 135,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-060",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max B: turbine entropy rise >= 0 (adiabatic)",
+   "recorded_detail": "1.952e+01 J/kgK",
+   "recorded_verdict": "PASS",
+   "log_line": 136,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-061",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max B: recuperator pinch >= minimum",
+   "recorded_detail": "5.00 K",
+   "recorded_verdict": "PASS",
+   "log_line": 137,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-062",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max B: MED energy closure",
+   "recorded_detail": "0.00e+00 W",
+   "recorded_verdict": "PASS",
+   "log_line": 138,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-063",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max B: MED GOR below number of effects",
+   "recorded_detail": "GOR 6.43, N 9",
+   "recorded_verdict": "PASS",
+   "log_line": 139,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-064",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max B: tower below ideal bound g.H/(cp.T0)",
+   "recorded_detail": "0.00336 <= 0.00654",
+   "recorded_verdict": "PASS",
+   "log_line": 140,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-065",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max B: facility energy closure",
+   "recorded_detail": "0.00e+00 W",
+   "recorded_verdict": "PASS",
+   "log_line": 141,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-066",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max B: cascade only adds",
+   "recorded_detail": "0.3500 >= 0.3479",
+   "recorded_verdict": "PASS",
+   "log_line": 142,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-067",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max C: MED energy closure",
+   "recorded_detail": "-1.49e-08 W",
+   "recorded_verdict": "PASS",
+   "log_line": 143,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-068",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max C: MED GOR below number of effects",
+   "recorded_detail": "GOR 6.43, N 9",
+   "recorded_verdict": "PASS",
+   "log_line": 144,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-069",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max C: tower below ideal bound g.H/(cp.T0)",
+   "recorded_detail": "0.00336 <= 0.00654",
+   "recorded_verdict": "PASS",
+   "log_line": 145,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-070",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max C: facility energy closure",
+   "recorded_detail": "0.00e+00 W",
+   "recorded_verdict": "PASS",
+   "log_line": 146,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-071",
+   "protocol": "E3",
+   "name": "E3.2/3 SiC-max C: cascade only adds",
+   "recorded_detail": "0.0034 >= 0.0000",
+   "recorded_verdict": "PASS",
+   "log_line": 147,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-072",
+   "protocol": "E3",
+   "name": "E3.3 config A: electricity rises with chip temperature",
+   "recorded_detail": "3.02 < 23.99 < 35.00",
+   "recorded_verdict": "PASS",
+   "log_line": 148,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-073",
+   "protocol": "E3",
+   "name": "E3.3 Si A: eta_total = eta1 + (1-eta1)eta2",
+   "recorded_detail": "0.030222",
+   "recorded_verdict": "PASS",
+   "log_line": 149,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-074",
+   "protocol": "E3",
+   "name": "E3.3 SiC-300 A: eta_total = eta1 + (1-eta1)eta2",
+   "recorded_detail": "0.239887",
+   "recorded_verdict": "PASS",
+   "log_line": 150,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-075",
+   "protocol": "E3",
+   "name": "E3.3 SiC-max A: eta_total = eta1 + (1-eta1)eta2",
+   "recorded_detail": "0.350042",
+   "recorded_verdict": "PASS",
+   "log_line": 151,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-076",
+   "protocol": "E3",
+   "name": "E3.6 Si C: coolant below benchmark MED steam, GOR falls below the commercial range (derived finding)",
+   "recorded_detail": "steam 57.0 degC, GOR 4.33",
+   "recorded_verdict": "PASS",
+   "log_line": 152,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-077",
+   "protocol": "E3",
+   "name": "E3.6 SiC-300 B: MED GOR does not exceed the published upper bound 12 (water never overstated)",
+   "recorded_detail": "GOR 6.43; published 8-12; water understated by up to 20% against the commercial lower bound",
+   "recorded_verdict": "PASS",
+   "log_line": 153,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-078",
+   "protocol": "E3",
+   "name": "E3.6 SiC-300 C: MED GOR does not exceed the published upper bound 12 (water never overstated)",
+   "recorded_detail": "GOR 6.43; published 8-12; water understated by up to 20% against the commercial lower bound",
+   "recorded_verdict": "PASS",
+   "log_line": 154,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-079",
+   "protocol": "E3",
+   "name": "E3.6 SiC-max B: MED GOR does not exceed the published upper bound 12 (water never overstated)",
+   "recorded_detail": "GOR 6.43; published 8-12; water understated by up to 20% against the commercial lower bound",
+   "recorded_verdict": "PASS",
+   "log_line": 155,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-080",
+   "protocol": "E3",
+   "name": "E3.6 SiC-max C: MED GOR does not exceed the published upper bound 12 (water never overstated)",
+   "recorded_detail": "GOR 6.43; published 8-12; water understated by up to 20% against the commercial lower bound",
+   "recorded_verdict": "PASS",
+   "log_line": 156,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-081",
+   "protocol": "E3",
+   "name": "E3.6 credited ORC efficiency never exceeds demonstrated practice",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 157,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-082",
+   "protocol": "E3",
+   "name": "E3.6 credited ORC efficiency is the lesser of model and practice",
+   "recorded_detail": "0.2301",
+   "recorded_verdict": "PASS",
+   "log_line": 158,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-083",
+   "protocol": "E3",
+   "name": "E3.6 pump efficiency 0.25: ORC physically valid",
+   "recorded_detail": "0.2301",
+   "recorded_verdict": "PASS",
+   "log_line": 159,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-084",
+   "protocol": "E3",
+   "name": "E3.6 pump efficiency 0.6: ORC physically valid",
+   "recorded_detail": "0.2400",
+   "recorded_verdict": "PASS",
+   "log_line": 160,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-085",
+   "protocol": "E3",
+   "name": "E3.6 sCO2 compressor inlet equals the registry derivation",
+   "recorded_detail": "35.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 161,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-086",
+   "protocol": "E3",
+   "name": "E3.6 simple sCO2 below the recompression benchmark at higher temperature",
+   "recorded_detail": "0.3479 < 0.453",
+   "recorded_verdict": "PASS",
+   "log_line": 162,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-087",
+   "protocol": "E3",
+   "name": "E3.4 Si C: water produced exceeds the hyperscale facility's water consumed",
+   "recorded_detail": "15810 > 240 m3/day",
+   "recorded_verdict": "PASS",
+   "log_line": 163,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-088",
+   "protocol": "E3",
+   "name": "E3.4 Si C: water value exceeds the electricity premium over hyperscale (benchmark prices)",
+   "recorded_detail": "$7905 vs $2678 per day",
+   "recorded_verdict": "PASS",
+   "log_line": 164,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-089",
+   "protocol": "E3",
+   "name": "E3.4 SiC-300 A: grid draw below efficient hyperscale",
+   "recorded_detail": "85.01 MW",
+   "recorded_verdict": "PASS",
+   "log_line": 165,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-090",
+   "protocol": "E3",
+   "name": "E3.4 SiC-300 B: grid draw below efficient hyperscale",
+   "recorded_detail": "85.55 MW",
+   "recorded_verdict": "PASS",
+   "log_line": 166,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-091",
+   "protocol": "E3",
+   "name": "E3.4 SiC-300 B: water produced exceeds the hyperscale facility's water consumed",
+   "recorded_detail": "5134 > 240 m3/day",
+   "recorded_verdict": "PASS",
+   "log_line": 167,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-092",
+   "protocol": "E3",
+   "name": "E3.4 SiC-300 C: water produced exceeds the hyperscale facility's water consumed",
+   "recorded_detail": "23841 > 240 m3/day",
+   "recorded_verdict": "PASS",
+   "log_line": 168,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-093",
+   "protocol": "E3",
+   "name": "E3.4 SiC-300 C: water value exceeds the electricity premium over hyperscale (benchmark prices)",
+   "recorded_detail": "$11920 vs $4387 per day",
+   "recorded_verdict": "PASS",
+   "log_line": 169,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-094",
+   "protocol": "E3",
+   "name": "E3.4 SiC-max A: grid draw below efficient hyperscale",
+   "recorded_detail": "74.00 MW",
+   "recorded_verdict": "PASS",
+   "log_line": 170,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-095",
+   "protocol": "E3",
+   "name": "E3.4 SiC-max B: grid draw below efficient hyperscale",
+   "recorded_detail": "74.45 MW",
+   "recorded_verdict": "PASS",
+   "log_line": 171,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-096",
+   "protocol": "E3",
+   "name": "E3.4 SiC-max B: water produced exceeds the hyperscale facility's water consumed",
+   "recorded_detail": "4390 > 240 m3/day",
+   "recorded_verdict": "PASS",
+   "log_line": 172,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-097",
+   "protocol": "E3",
+   "name": "E3.4 SiC-max C: water produced exceeds the hyperscale facility's water consumed",
+   "recorded_detail": "23841 > 240 m3/day",
+   "recorded_verdict": "PASS",
+   "log_line": 173,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-098",
+   "protocol": "E3",
+   "name": "E3.4 SiC-max C: water value exceeds the electricity premium over hyperscale (benchmark prices)",
+   "recorded_detail": "$11920 vs $4387 per day",
+   "recorded_verdict": "PASS",
+   "log_line": 174,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-099",
+   "protocol": "E3",
+   "name": "E3.7 fault caught: ORC expander efficiency 1.6 (beats Carnot)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 175,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-100",
+   "protocol": "E3",
+   "name": "E3.7 fault caught: sCO2 turbine efficiency 1.5",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 176,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-101",
+   "protocol": "E3",
+   "name": "E3.7 fault caught: recuperator effectiveness 1.5 (temperature cross)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 177,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-102",
+   "protocol": "E3",
+   "name": "E3.7 fault caught: MED loss -0.5 (energy created in effects)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 178,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-103",
+   "protocol": "E3",
+   "name": "E3.7 fault caught: rejected heat dropped from ledger",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 179,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E3-104",
+   "protocol": "E3",
+   "name": "E3.7 fault caught: tower turbine efficiency 4.0",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 180,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-001",
+   "protocol": "E4",
+   "name": "E4.1 silicon dynamic share falls as coolant warms (leakage rises)",
+   "recorded_detail": "0.936 -> 0.228",
+   "recorded_verdict": "PASS",
+   "log_line": 84,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-002",
+   "protocol": "E4",
+   "name": "E4.1 recovered electricity rises with coolant temperature",
+   "recorded_detail": "0.0034 -> 0.0614",
+   "recorded_verdict": "PASS",
+   "log_line": 85,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-003",
+   "protocol": "E4",
+   "name": "E4.1 silicon run hotter than the baseline junction never beats hyperscale (leakage outruns recovery)",
+   "recorded_detail": "best hot-silicon case -4.4% vs hyperscale",
+   "recorded_verdict": "PASS",
+   "log_line": 86,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-004",
+   "protocol": "E4",
+   "name": "E4.1 silicon 35 degC: junction within limit",
+   "recorded_detail": "70.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 87,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-005",
+   "protocol": "E4",
+   "name": "E4.1 silicon 35 degC: recovery below Carnot to ambient",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 88,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-006",
+   "protocol": "E4",
+   "name": "E4.1 silicon 40 degC: junction within limit",
+   "recorded_detail": "75.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 89,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-007",
+   "protocol": "E4",
+   "name": "E4.1 silicon 40 degC: recovery below Carnot to ambient",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 90,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-008",
+   "protocol": "E4",
+   "name": "E4.1 silicon 45 degC: junction within limit",
+   "recorded_detail": "80.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 91,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-009",
+   "protocol": "E4",
+   "name": "E4.1 silicon 45 degC: recovery below Carnot to ambient",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 92,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-010",
+   "protocol": "E4",
+   "name": "E4.1 silicon 50 degC: junction within limit",
+   "recorded_detail": "85.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 93,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-011",
+   "protocol": "E4",
+   "name": "E4.1 silicon 50 degC: recovery below Carnot to ambient",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 94,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-012",
+   "protocol": "E4",
+   "name": "E4.1 silicon 55 degC: junction within limit",
+   "recorded_detail": "90.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 95,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-013",
+   "protocol": "E4",
+   "name": "E4.1 silicon 55 degC: recovery below Carnot to ambient",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 96,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-014",
+   "protocol": "E4",
+   "name": "E4.1 silicon 60 degC: junction within limit",
+   "recorded_detail": "95.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 97,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-015",
+   "protocol": "E4",
+   "name": "E4.1 silicon 60 degC: recovery below Carnot to ambient",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 98,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-016",
+   "protocol": "E4",
+   "name": "E4.1 silicon 65 degC: junction within limit",
+   "recorded_detail": "100.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 99,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-017",
+   "protocol": "E4",
+   "name": "E4.1 silicon 65 degC: recovery below Carnot to ambient",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 100,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-018",
+   "protocol": "E4",
+   "name": "E4.1 silicon 70 degC: junction within limit",
+   "recorded_detail": "100.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 101,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-019",
+   "protocol": "E4",
+   "name": "E4.1 silicon 70 degC: recovery below Carnot to ambient",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 102,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-020",
+   "protocol": "E4",
+   "name": "E4.1 silicon 75 degC: junction within limit",
+   "recorded_detail": "100.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 103,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-021",
+   "protocol": "E4",
+   "name": "E4.1 silicon 75 degC: recovery below Carnot to ambient",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 104,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-022",
+   "protocol": "E4",
+   "name": "E4.1 silicon 80 degC: junction within limit",
+   "recorded_detail": "100.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 105,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-023",
+   "protocol": "E4",
+   "name": "E4.1 silicon 80 degC: recovery below Carnot to ambient",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 106,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-024",
+   "protocol": "E4",
+   "name": "E4.1 silicon 85 degC: junction within limit",
+   "recorded_detail": "100.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 107,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-025",
+   "protocol": "E4",
+   "name": "E4.1 silicon 85 degC: recovery below Carnot to ambient",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 108,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-026",
+   "protocol": "E4",
+   "name": "E4.1 hottest coolant carrying full design power agrees with the registry value Tj,max - Rth P (to the scan step)",
+   "recorded_detail": "scan 65 degC, registry 65.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 109,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-027",
+   "protocol": "E4",
+   "name": "E4.2 at every corner, the best hot-silicon case gains less than SiC at its design point",
+   "recorded_detail": "16 of 16 corners",
+   "recorded_verdict": "PASS",
+   "log_line": 110,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-028",
+   "protocol": "E4",
+   "name": "E4.2 uniform dominance: the best hot-silicon gain at any corner is below the smallest SiC gain at any corner",
+   "recorded_detail": "4.32% < 34.97%",
+   "recorded_verdict": "PASS",
+   "log_line": 111,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-029",
+   "protocol": "E4",
+   "name": "E4.3 SiC leakage negligible at every coolant temperature (dyn share > 0.999)",
+   "recorded_detail": "min 0.999144",
+   "recorded_verdict": "PASS",
+   "log_line": 112,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-030",
+   "protocol": "E4",
+   "name": "E4.3 SiC carries full design power within its junction limit at every point",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 113,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-031",
+   "protocol": "E4",
+   "name": "E4.3 required efficiency never rises with temperature within a cycle family (to within SiC's own leakage where the ORC practice ceiling binds)",
+   "recorded_detail": "ORC 0.786 -> 0.683; sCO2 0.663 -> 0.578",
+   "recorded_verdict": "PASS",
+   "log_line": 114,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-032",
+   "protocol": "E4",
+   "name": "E4.3 at the SiC design point the chip need not match silicon's efficiency",
+   "recorded_detail": "eps* 0.663",
+   "recorded_verdict": "PASS",
+   "log_line": 115,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-033",
+   "protocol": "E4",
+   "name": "E4.3 at the derived SiC coolant limit the required efficiency is lowest",
+   "recorded_detail": "eps* 0.578",
+   "recorded_verdict": "PASS",
+   "log_line": 116,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-034",
+   "protocol": "E4",
+   "name": "E4.3 even at the least favourable leakage share, SiC need not match silicon",
+   "recorded_detail": "eps* 0.741 / 0.645",
+   "recorded_verdict": "PASS",
+   "log_line": 117,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-035",
+   "protocol": "E4",
+   "name": "E4.3 eps* scales with the baseline dynamic share (1 - leak), to within SiC's own leakage",
+   "recorded_detail": "0.526317 vs 0.526316",
+   "recorded_verdict": "PASS",
+   "log_line": 118,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-036",
+   "protocol": "E4",
+   "name": "E4.4 baseline silicon (85 C Tj): ledger closes (computation + leakage = 1 = recovered + rejected)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 119,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-037",
+   "protocol": "E4",
+   "name": "E4.4 silicon, 65 C coolant: ledger closes (computation + leakage = 1 = recovered + rejected)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 120,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-038",
+   "protocol": "E4",
+   "name": "E4.4 SiC, 300 C coolant: ledger closes (computation + leakage = 1 = recovered + rejected)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 121,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-039",
+   "protocol": "E4",
+   "name": "E4.4 SiC, 465.0 C coolant: ledger closes (computation + leakage = 1 = recovered + rejected)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 122,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-040",
+   "protocol": "E4",
+   "name": "E4.5 fault caught: leakage switched off (dyn share constant)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 123,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-041",
+   "protocol": "E4",
+   "name": "E4.5 fault caught: ORC expander efficiency 1.6 in the recovery model",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 124,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-042",
+   "protocol": "E4",
+   "name": "E4.5 fault caught: hot silicon credited with the baseline dynamic share",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 125,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E4-043",
+   "protocol": "E4",
+   "name": "E4.5 fault caught: recovered electricity exceeding the heat input",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 126,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-001",
+   "protocol": "E5",
+   "name": "E5.1 efficiency proportional to height",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 44,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-002",
+   "protocol": "E5",
+   "name": "E5.1 realised below ideal at every height",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 45,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-003",
+   "protocol": "E5",
+   "name": "E5.2 H = 200 m: tower ideal below Carnot to the column-top air",
+   "recorded_detail": "0.0065 < 0.0541",
+   "recorded_verdict": "PASS",
+   "log_line": 46,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-004",
+   "protocol": "E5",
+   "name": "E5.2 H = 1000 m: tower ideal below Carnot to the column-top air",
+   "recorded_detail": "0.0327 < 0.0790",
+   "recorded_verdict": "PASS",
+   "log_line": 47,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-005",
+   "protocol": "E5",
+   "name": "E5.2 H = 5000 m: tower ideal below Carnot to the column-top air",
+   "recorded_detail": "0.1634 < 0.2035",
+   "recorded_verdict": "PASS",
+   "log_line": 48,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-006",
+   "protocol": "E5",
+   "name": "E5.2 H = 10000 m: tower ideal below Carnot to the column-top air",
+   "recorded_detail": "0.3269 < 0.3591",
+   "recorded_verdict": "PASS",
+   "log_line": 49,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-007",
+   "protocol": "E5",
+   "name": "E5.2 the tallest column exceeds the Carnot limit of plume heat to ground air",
+   "recorded_detail": "0.327 > 0.048: the cold reservoir aloft is what makes this possible",
+   "recorded_verdict": "PASS",
+   "log_line": 50,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-008",
+   "protocol": "E5",
+   "name": "E5.3 35 degC humid exhaust carries more heat per kg of air",
+   "recorded_detail": "x7.7",
+   "recorded_verdict": "PASS",
+   "log_line": 51,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-009",
+   "protocol": "E5",
+   "name": "E5.3 35 degC humid exhaust is more buoyant than dry air",
+   "recorded_detail": "x1.48",
+   "recorded_verdict": "PASS",
+   "log_line": 52,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-010",
+   "protocol": "E5",
+   "name": "E5.3 40 degC humid exhaust carries more heat per kg of air",
+   "recorded_detail": "x7.6",
+   "recorded_verdict": "PASS",
+   "log_line": 53,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-011",
+   "protocol": "E5",
+   "name": "E5.3 40 degC humid exhaust is more buoyant than dry air",
+   "recorded_detail": "x1.47",
+   "recorded_verdict": "PASS",
+   "log_line": 54,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-012",
+   "protocol": "E5",
+   "name": "E5.3 45 degC humid exhaust carries more heat per kg of air",
+   "recorded_detail": "x8.0",
+   "recorded_verdict": "PASS",
+   "log_line": 55,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-013",
+   "protocol": "E5",
+   "name": "E5.3 45 degC humid exhaust is more buoyant than dry air",
+   "recorded_detail": "x1.50",
+   "recorded_verdict": "PASS",
+   "log_line": 56,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-014",
+   "protocol": "E5",
+   "name": "E5.3 RH 0.3: humid exhaust carries more heat per kg of air",
+   "recorded_detail": "x8.3",
+   "recorded_verdict": "PASS",
+   "log_line": 57,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-015",
+   "protocol": "E5",
+   "name": "E5.3 RH 0.8: humid exhaust carries more heat per kg of air",
+   "recorded_detail": "x6.5",
+   "recorded_verdict": "PASS",
+   "log_line": 58,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-016",
+   "protocol": "E5",
+   "name": "E5.4 H_eff 1000 m: bound stays below Carnot to the column-top air",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 59,
+   "static_class": "DUPLICATE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-017",
+   "protocol": "E5",
+   "name": "E5.4 H_eff 5000 m: bound stays below Carnot to the column-top air",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 60,
+   "static_class": "DUPLICATE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-018",
+   "protocol": "E5",
+   "name": "E5.4 H_eff 10000 m: bound stays below Carnot to the column-top air",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 61,
+   "static_class": "DUPLICATE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-019",
+   "protocol": "E5",
+   "name": "E5.5 fault caught: tower efficiency computed with T0 in Celsius",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 62,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-020",
+   "protocol": "E5",
+   "name": "E5.5 fault caught: humid enthalpy replaced by half the dry value",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 63,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E5-021",
+   "protocol": "E5",
+   "name": "E5.5 fault caught: turbine extracting more than the full pressure drop (factor 1.5)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 64,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-001",
+   "protocol": "E6",
+   "name": "E6.0 US: valuation inputs obey the first law and sign conventions",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 66,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-002",
+   "protocol": "E6",
+   "name": "E6.0 EU-lo: valuation inputs obey the first law and sign conventions",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 67,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-003",
+   "protocol": "E6",
+   "name": "E6.0 EU: valuation inputs obey the first law and sign conventions",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 68,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-004",
+   "protocol": "E6",
+   "name": "E6.0 EU-hi: valuation inputs obey the first law and sign conventions",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 69,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-005",
+   "protocol": "E6",
+   "name": "E6.1 plastics pyrolysis is beyond every chip class within the demonstrated SiC junction limit (derived finding)",
+   "recorded_detail": "needs coolant 520 degC, i.e. Tj 555 degC at Rth 0.050, P 700 W; demonstrated 500 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 70,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-006",
+   "protocol": "E6",
+   "name": "E6.1 pyrolysis unreachable at both ends of its published temperature range",
+   "recorded_detail": "range (500.0, 650.0) degC",
+   "recorded_verdict": "PASS",
+   "log_line": 71,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-007",
+   "protocol": "E6",
+   "name": "E6.1 silicon reaches no steam or process band",
+   "recorded_detail": "65.0 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 72,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-008",
+   "protocol": "E6",
+   "name": "E6.1 a hotter supply reaches every band a cooler one reaches",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 73,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-009",
+   "protocol": "E6",
+   "name": "E6.1 the SiC design point reaches every steam band and amine regeneration",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 74,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-010",
+   "protocol": "E6",
+   "name": "E6.2 Si: water first (MED on chip heat) at 1.00 USD/m3 within its physical bound",
+   "recorded_detail": "5.47",
+   "recorded_verdict": "PASS",
+   "log_line": 75,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-011",
+   "protocol": "E6",
+   "name": "E6.2 Si: grid electricity (ORC Toluene, 2.7%) within its physical bound",
+   "recorded_detail": "2.29",
+   "recorded_verdict": "PASS",
+   "log_line": 76,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-012",
+   "protocol": "E6",
+   "name": "E6.2 Si: water first (MED on chip heat) at 0.50 USD/m3 within its physical bound",
+   "recorded_detail": "2.18",
+   "recorded_verdict": "PASS",
+   "log_line": 77,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-013",
+   "protocol": "E6",
+   "name": "E6.2 SiC-300: cascade: power (ORC Toluene, 12.1%) -> amine solvent regeneration within its physical bound",
+   "recorded_detail": "22.49",
+   "recorded_verdict": "PASS",
+   "log_line": 78,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-014",
+   "protocol": "E6",
+   "name": "E6.2 SiC-300: power + water at 1.00 USD/m3 within its physical bound",
+   "recorded_detail": "22.10",
+   "recorded_verdict": "PASS",
+   "log_line": 79,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-015",
+   "protocol": "E6",
+   "name": "E6.2 SiC-300: power + water at 0.50 USD/m3 within its physical bound",
+   "recorded_detail": "21.03",
+   "recorded_verdict": "PASS",
+   "log_line": 80,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-016",
+   "protocol": "E6",
+   "name": "E6.2 SiC-300: cascade: power (ORC Toluene, 8.9%) -> steam 4.8 bar(a) within its physical bound",
+   "recorded_detail": "20.20",
+   "recorded_verdict": "PASS",
+   "log_line": 81,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-017",
+   "protocol": "E6",
+   "name": "E6.2 SiC-300: grid electricity (sCO2, 23.7%) within its physical bound",
+   "recorded_detail": "20.20",
+   "recorded_verdict": "PASS",
+   "log_line": 82,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-018",
+   "protocol": "E6",
+   "name": "E6.2 SiC-300: cascade: power (ORC Toluene, 4.0%) -> steam 15.5 bar(a) within its physical bound",
+   "recorded_detail": "16.74",
+   "recorded_verdict": "PASS",
+   "log_line": 83,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-019",
+   "protocol": "E6",
+   "name": "E6.2 SiC-300: cascade: power (ORC Toluene, 0.5%) -> steam 39.8 bar(a) within its physical bound",
+   "recorded_detail": "14.18",
+   "recorded_verdict": "PASS",
+   "log_line": 84,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-020",
+   "protocol": "E6",
+   "name": "E6.2 SiC-300: direct process heat within its physical bound",
+   "recorded_detail": "13.86",
+   "recorded_verdict": "PASS",
+   "log_line": 85,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-021",
+   "protocol": "E6",
+   "name": "E6.2 SiC-max: power + water at 1.00 USD/m3 within its physical bound",
+   "recorded_detail": "31.23",
+   "recorded_verdict": "PASS",
+   "log_line": 86,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-022",
+   "protocol": "E6",
+   "name": "E6.2 SiC-max: power + water at 0.50 USD/m3 within its physical bound",
+   "recorded_detail": "30.31",
+   "recorded_verdict": "PASS",
+   "log_line": 87,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-023",
+   "protocol": "E6",
+   "name": "E6.2 SiC-max: grid electricity (sCO2, 34.8%) within its physical bound",
+   "recorded_detail": "29.60",
+   "recorded_verdict": "PASS",
+   "log_line": 88,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-024",
+   "protocol": "E6",
+   "name": "E6.2 SiC-max: cascade: power (ORC Toluene, 11.4%) -> amine solvent regeneration within its physical bound",
+   "recorded_detail": "21.97",
+   "recorded_verdict": "PASS",
+   "log_line": 89,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-025",
+   "protocol": "E6",
+   "name": "E6.2 SiC-max: cascade: power (ORC Toluene, 8.1%) -> steam 4.8 bar(a) within its physical bound",
+   "recorded_detail": "19.63",
+   "recorded_verdict": "PASS",
+   "log_line": 90,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-026",
+   "protocol": "E6",
+   "name": "E6.2 SiC-max: cascade: power (ORC Toluene, 3.0%) -> steam 15.5 bar(a) within its physical bound",
+   "recorded_detail": "16.01",
+   "recorded_verdict": "PASS",
+   "log_line": 91,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-027",
+   "protocol": "E6",
+   "name": "E6.2 SiC-max: direct process heat within its physical bound",
+   "recorded_detail": "13.86",
+   "recorded_verdict": "PASS",
+   "log_line": 92,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-028",
+   "protocol": "E6",
+   "name": "E6.2 at US prices, every SiC class earns most from an electricity-led option",
+   "recorded_detail": "water first (MED on chip heat) at 1.00 USD/m3; cascade: power (ORC Toluene, 12.1%) -> amine solvent regeneration; power + water at 1.00 USD/m3",
+   "recorded_verdict": "PASS",
+   "log_line": 93,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-029",
+   "protocol": "E6",
+   "name": "E6.2 at US prices, grid electricity beats direct process heat at the SiC design point",
+   "recorded_detail": "20.20 vs 13.86",
+   "recorded_verdict": "PASS",
+   "log_line": 94,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-030",
+   "protocol": "E6",
+   "name": "E6.2 hydrogen break-even = electricity price x electrolysis energy (derived)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 95,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-031",
+   "protocol": "E6",
+   "name": "E6.3 US: break-even below the EIA industrial price (electricity wins)",
+   "recorded_detail": "58.4 < 85.1 USD/MWh",
+   "recorded_verdict": "PASS",
+   "log_line": 96,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-032",
+   "protocol": "E6",
+   "name": "E6.3 higher gas price raises the break-even",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 97,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-033",
+   "protocol": "E6",
+   "name": "E6.3 a hotter supply lowers the break-even (better cycle)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 98,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-034",
+   "protocol": "E6",
+   "name": "E6.5 fault caught: boiler efficiency 1.2 (heat worth more than its fuel)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 99,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-035",
+   "protocol": "E6",
+   "name": "E6.5 fault caught: electricity at the SiC design point valued at 60% conversion",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 100,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-036",
+   "protocol": "E6",
+   "name": "E6.5 fault caught: silicon heat assigned to plastics pyrolysis",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 101,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-037",
+   "protocol": "E6",
+   "name": "E6.5 fault caught: negative carbon price",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 102,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E6-038",
+   "protocol": "E6",
+   "name": "E6.5 fault caught: heat credited at twice its displaced-fuel value",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 103,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-001",
+   "protocol": "E7",
+   "name": "E7 every sample is feasible and passes the E3 physical checks",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 77,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-002",
+   "protocol": "E7",
+   "name": "E7.1 savings positive in every sample against hyperscale, with no leakage credit",
+   "recorded_detail": "min 162.1 M USD/GW/yr",
+   "recorded_verdict": "PASS",
+   "log_line": 78,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-003",
+   "protocol": "E7",
+   "name": "E7.1 recovery is monotone in each swept input (so the corner is the bound)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 79,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-004",
+   "protocol": "E7",
+   "name": "E7.1 the least favourable corner is physically valid and still saves",
+   "recorded_detail": "158.8 M USD/GW/yr",
+   "recorded_verdict": "PASS",
+   "log_line": 80,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-005",
+   "protocol": "E7",
+   "name": "E7.1 no sample falls below the least favourable corner",
+   "recorded_detail": "162.1 >= 158.8",
+   "recorded_verdict": "PASS",
+   "log_line": 81,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-006",
+   "protocol": "E7",
+   "name": "E7.1 savings equal recovered electricity plus the PUE gap (identity)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 82,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-007",
+   "protocol": "E7",
+   "name": "E7.2 savings exactly linear in price",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 83,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-008",
+   "protocol": "E7",
+   "name": "E7.2 break-even overhead exceeds the hyperscale overhead in every sample (derived: overhead* = PUE_h - 1 + recovered)",
+   "recorded_detail": "min 0.307 > 0.090",
+   "recorded_verdict": "PASS",
+   "log_line": 84,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-009",
+   "protocol": "E7",
+   "name": "E7.2 with US-average overhead the furnace still beats the US-average facility",
+   "recorded_detail": "178.8 M USD/GW/yr",
+   "recorded_verdict": "PASS",
+   "log_line": 85,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-010",
+   "protocol": "E7",
+   "name": "E7.3 the leakage credit is non-negative across the sweep and rises with leakage",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 86,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-011",
+   "protocol": "E7",
+   "name": "E7.4 epsilon* below 1 in every sample at the least favourable leakage share",
+   "recorded_detail": "max 0.761",
+   "recorded_verdict": "PASS",
+   "log_line": 87,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-012",
+   "protocol": "E7",
+   "name": "E7.4 coherence: nominal epsilon* equals E4's",
+   "recorded_detail": "0.662933 vs 0.662933",
+   "recorded_verdict": "PASS",
+   "log_line": 88,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-013",
+   "protocol": "E7",
+   "name": "E7.5 a taller tower recovers more (one-at-a-time, deterministic)",
+   "recorded_detail": "+0.0026",
+   "recorded_verdict": "PASS",
+   "log_line": 89,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-014",
+   "protocol": "E7",
+   "name": "E7.5 a better expander never lowers recovery (one-at-a-time, deterministic)",
+   "recorded_detail": "0.2373 -> 0.2400",
+   "recorded_verdict": "PASS",
+   "log_line": 90,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-015",
+   "protocol": "E7",
+   "name": "E7.7 med_tbt = 66: configuration B feasible, physically valid, and below hyperscale grid draw",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 91,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-016",
+   "protocol": "E7",
+   "name": "E7.7 med_tbt = 72: configuration B feasible, physically valid, and below hyperscale grid draw",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 92,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-017",
+   "protocol": "E7",
+   "name": "E7.7 med_kwh_m3 = 1.5: configuration B feasible, physically valid, and below hyperscale grid draw",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 93,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-018",
+   "protocol": "E7",
+   "name": "E7.7 med_kwh_m3 = 2.5: configuration B feasible, physically valid, and below hyperscale grid draw",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 94,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-019",
+   "protocol": "E7",
+   "name": "E7.7 med_brine_salinity = 55: configuration B feasible, physically valid, and below hyperscale grid draw",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 95,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-020",
+   "protocol": "E7",
+   "name": "E7.7 med_brine_salinity = 70: configuration B feasible, physically valid, and below hyperscale grid draw",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 96,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-021",
+   "protocol": "E7",
+   "name": "E7.7 med_loss = 0: configuration B feasible, physically valid, and below hyperscale grid draw",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 97,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-022",
+   "protocol": "E7",
+   "name": "E7.7 med_loss = 0.03: configuration B feasible, physically valid, and below hyperscale grid draw",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 98,
+   "static_class": "PHYSICAL_BOUND",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-023",
+   "protocol": "E7",
+   "name": "E7.7 wue_hyperscale = 0.1: water produced exceeds the hyperscale facility's water consumed",
+   "recorded_detail": "5134 > 240 m3/day",
+   "recorded_verdict": "PASS",
+   "log_line": 99,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-024",
+   "protocol": "E7",
+   "name": "E7.7 wue_hyperscale = 0.3: water produced exceeds the hyperscale facility's water consumed",
+   "recorded_detail": "5134 > 720 m3/day",
+   "recorded_verdict": "PASS",
+   "log_line": 100,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-025",
+   "protocol": "E7",
+   "name": "E7.6 fault caught: expander efficiency 1.6 in a sample (rejected, never selected)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 101,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-026",
+   "protocol": "E7",
+   "name": "E7.6 fault caught: negative overhead inflates savings above the no-overhead ceiling",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 102,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E7-027",
+   "protocol": "E7",
+   "name": "E7.6 fault caught: leakage credit folded into the primary result",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 103,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-001",
+   "protocol": "E8",
+   "name": "E8.1 Petroleum refineries (324110): value-added reference exceeds the displaced fuel (lower bound)",
+   "recorded_detail": "x10.0",
+   "recorded_verdict": "PASS",
+   "log_line": 74,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-002",
+   "protocol": "E8",
+   "name": "E8.1 Petroleum refineries (324110): leverage equals value added per MWh / gas price (identity)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 75,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-003",
+   "protocol": "E8",
+   "name": "E8.1 Petrochemicals (325110): value-added reference exceeds the displaced fuel (lower bound)",
+   "recorded_detail": "x12.4",
+   "recorded_verdict": "PASS",
+   "log_line": 76,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-004",
+   "protocol": "E8",
+   "name": "E8.1 Petrochemicals (325110): leverage equals value added per MWh / gas price (identity)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 77,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-005",
+   "protocol": "E8",
+   "name": "E8.1 Other basic organic chemicals (325199): value-added reference exceeds the displaced fuel (lower bound)",
+   "recorded_detail": "x14.5",
+   "recorded_verdict": "PASS",
+   "log_line": 78,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-006",
+   "protocol": "E8",
+   "name": "E8.1 Other basic organic chemicals (325199): leverage equals value added per MWh / gas price (identity)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 79,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-007",
+   "protocol": "E8",
+   "name": "E8.1 Plastics materials and resins (325211): value-added reference exceeds the displaced fuel (lower bound)",
+   "recorded_detail": "x14.0",
+   "recorded_verdict": "PASS",
+   "log_line": 80,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-008",
+   "protocol": "E8",
+   "name": "E8.1 Plastics materials and resins (325211): leverage equals value added per MWh / gas price (identity)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 81,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-009",
+   "protocol": "E8",
+   "name": "E8.1 All manufacturing: value-added reference exceeds the displaced fuel (lower bound)",
+   "recorded_detail": "x51.3",
+   "recorded_verdict": "PASS",
+   "log_line": 82,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-010",
+   "protocol": "E8",
+   "name": "E8.1 All manufacturing: leverage equals value added per MWh / gas price (identity)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 83,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-011",
+   "protocol": "E8",
+   "name": "E8.1 every oil-to-products industry carries at least ten times the displaced fuel in value added",
+   "recorded_detail": "min x10.0",
+   "recorded_verdict": "PASS",
+   "log_line": 84,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-012",
+   "protocol": "E8",
+   "name": "E8.2 the hottest SiC class reaches the whole below-300 degC band",
+   "recorded_detail": "445 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 85,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-013",
+   "protocol": "E8",
+   "name": "E8.2 the SiC design point reaches every registered steam band",
+   "recorded_detail": "280 >= 250 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 86,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-014",
+   "protocol": "E8",
+   "name": "E8.2 silicon reaches none of the 100-300 degC band",
+   "recorded_detail": "45 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 87,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-015",
+   "protocol": "E8",
+   "name": "E8.2 share arithmetic reproduces the stated shares to within one point",
+   "recorded_detail": "72.8% vs 73%; 62.4% vs 63%",
+   "recorded_verdict": "PASS",
+   "log_line": 88,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-016",
+   "protocol": "E8",
+   "name": "E8.2 cracker pyrolysis is beyond every chip class (derived finding)",
+   "recorded_detail": "445 < 750 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 89,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-017",
+   "protocol": "E8",
+   "name": "E8.2 DOE intensity x production reproduces DOE total for ethylene (consistency)",
+   "recorded_detail": "373.8 TBtu",
+   "recorded_verdict": "PASS",
+   "log_line": 90,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-018",
+   "protocol": "E8",
+   "name": "E8.2b heat within reach is a share of refinery process heat between 0 and 1",
+   "recorded_detail": "0.624",
+   "recorded_verdict": "PASS",
+   "log_line": 91,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-019",
+   "protocol": "E8",
+   "name": "E8.2b fuel freed does not exceed the fuel refineries burn",
+   "recorded_detail": "1610 < 3375 TBtu",
+   "recorded_verdict": "PASS",
+   "log_line": 92,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-020",
+   "protocol": "E8",
+   "name": "E8.2b computation needed equals the heat supplied (First Law)",
+   "recorded_detail": "46.2 GW",
+   "recorded_verdict": "PASS",
+   "log_line": 93,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-021",
+   "protocol": "E8",
+   "name": "E8.2b the SiC design point reaches the refinery band's steam levels and silicon does not",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 94,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-022",
+   "protocol": "E8",
+   "name": "E8.3 direct heat : same heat delivered by both systems",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 95,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-023",
+   "protocol": "E8",
+   "name": "E8.3 direct heat : integrated useful output never exceeds its electricity input (no energy created)",
+   "recorded_detail": "8.760 <= 9.548 TWh",
+   "recorded_verdict": "PASS",
+   "log_line": 96,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-024",
+   "protocol": "E8",
+   "name": "E8.3 direct heat : integrated system buys less energy than today's",
+   "recorded_detail": "9.548 < 19.770 TWh",
+   "recorded_verdict": "PASS",
+   "log_line": 97,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-025",
+   "protocol": "E8",
+   "name": "E8.3 direct heat : CO2 from gas avoided = gas avoided x EPA factor",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 98,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-026",
+   "protocol": "E8",
+   "name": "E8.3 cascade (SiC: same heat delivered by both systems",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 99,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-027",
+   "protocol": "E8",
+   "name": "E8.3 cascade (SiC: integrated useful output never exceeds its electricity input (no energy created)",
+   "recorded_detail": "8.760 <= 9.548 TWh",
+   "recorded_verdict": "PASS",
+   "log_line": 100,
+   "static_class": "LEDGER",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-028",
+   "protocol": "E8",
+   "name": "E8.3 cascade (SiC: integrated system buys less energy than today's",
+   "recorded_detail": "8.487 < 18.532 TWh",
+   "recorded_verdict": "PASS",
+   "log_line": 101,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-029",
+   "protocol": "E8",
+   "name": "E8.3 cascade (SiC: CO2 from gas avoided = gas avoided x EPA factor",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 102,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-030",
+   "protocol": "E8",
+   "name": "E8.4 fault caught: boiler efficiency 1.2 (heat from less gas than its energy)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 103,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-031",
+   "protocol": "E8",
+   "name": "E8.4 fault caught: integrated output above its input (power 0.5 plus all heat)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 104,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-032",
+   "protocol": "E8",
+   "name": "E8.4 fault caught: value-added reference added to displacement (double count)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 105,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-033",
+   "protocol": "E8",
+   "name": "E8.4 fault caught: negative energy-to-value ratio",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 106,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E8-034",
+   "protocol": "E8",
+   "name": "E8.4 fault caught: cracker pyrolysis assigned to the hottest chip",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 107,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-001",
+   "protocol": "E9",
+   "name": "E9.1 T4: furnace computes the corpus for less than hyperscale",
+   "recorded_detail": "22% less",
+   "recorded_verdict": "PASS",
+   "log_line": 100,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-002",
+   "protocol": "E9",
+   "name": "E9.1 T5: furnace computes the corpus for less than hyperscale",
+   "recorded_detail": "22% less",
+   "recorded_verdict": "PASS",
+   "log_line": 101,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-003",
+   "protocol": "E9",
+   "name": "E9.1 coherence: tier energy equals E1.4",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 102,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-004",
+   "protocol": "E9",
+   "name": "E9.1 computing once saves at every N, including a single developer",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 103,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-005",
+   "protocol": "E9",
+   "name": "E9.2 the dataset basis gives lower error at every sample size, target and surface",
+   "recorded_detail": "24 of 24",
+   "recorded_verdict": "PASS",
+   "log_line": 104,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-006",
+   "protocol": "E9",
+   "name": "E9.2 the dataset basis is perfectly conditioned (orthonormal in the mass metric)",
+   "recorded_detail": "1.000000",
+   "recorded_verdict": "PASS",
+   "log_line": 105,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-007",
+   "protocol": "E9",
+   "name": "E9.3 share 0.02: flat conditioning grows as h^-2 (x4 per refinement, within 15%)",
+   "recorded_detail": "3.92, 4.26, 4.31",
+   "recorded_verdict": "PASS",
+   "log_line": 106,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-008",
+   "protocol": "E9",
+   "name": "E9.3 share 0.02: three refinements cost covariant GD less growth than one refinement costs flat GD",
+   "recorded_detail": "x1.84 < x3.85",
+   "recorded_verdict": "PASS",
+   "log_line": 107,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-009",
+   "protocol": "E9",
+   "name": "E9.3 share 0.02: the same holds against the strongest flat method (CG)",
+   "recorded_detail": "x1.00 < x2.00",
+   "recorded_verdict": "PASS",
+   "log_line": 108,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-010",
+   "protocol": "E9",
+   "name": "E9.3 share 0.02: covariant PCG iterations do not grow with resolution while CG grows at every refinement",
+   "recorded_detail": "PCG 22 -> 22; CG 21 -> 178",
+   "recorded_verdict": "PASS",
+   "log_line": 109,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-011",
+   "protocol": "E9",
+   "name": "E9.3 share 0.02: covariant GD uses fewer FLOP than flat GD at every level",
+   "recorded_detail": "1.3x, 1.9x, 2.0x, 1.9x",
+   "recorded_verdict": "PASS",
+   "log_line": 110,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-012",
+   "protocol": "E9",
+   "name": "E9.3 share 0.05: flat conditioning grows as h^-2 (x4 per refinement, within 15%)",
+   "recorded_detail": "3.92, 4.26, 4.31",
+   "recorded_verdict": "PASS",
+   "log_line": 111,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-013",
+   "protocol": "E9",
+   "name": "E9.3 share 0.05: three refinements cost covariant GD less growth than one refinement costs flat GD",
+   "recorded_detail": "x1.48 < x3.85",
+   "recorded_verdict": "PASS",
+   "log_line": 112,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-014",
+   "protocol": "E9",
+   "name": "E9.3 share 0.05: the same holds against the strongest flat method (CG)",
+   "recorded_detail": "x0.67 < x2.00",
+   "recorded_verdict": "PASS",
+   "log_line": 113,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-015",
+   "protocol": "E9",
+   "name": "E9.3 share 0.05: covariant PCG iterations do not grow with resolution while CG grows at every refinement",
+   "recorded_detail": "PCG 15 -> 10; CG 21 -> 178",
+   "recorded_verdict": "PASS",
+   "log_line": 114,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-016",
+   "protocol": "E9",
+   "name": "E9.3 share 0.05: covariant GD uses fewer FLOP than flat GD at every level",
+   "recorded_detail": "1.6x, 2.1x, 2.0x, 1.9x",
+   "recorded_verdict": "PASS",
+   "log_line": 115,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-017",
+   "protocol": "E9",
+   "name": "E9.3 share 0.1: flat conditioning grows as h^-2 (x4 per refinement, within 15%)",
+   "recorded_detail": "3.92, 4.26, 4.31",
+   "recorded_verdict": "PASS",
+   "log_line": 116,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-018",
+   "protocol": "E9",
+   "name": "E9.3 share 0.1: three refinements cost covariant GD less growth than one refinement costs flat GD",
+   "recorded_detail": "x1.79 < x3.85",
+   "recorded_verdict": "PASS",
+   "log_line": 117,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-019",
+   "protocol": "E9",
+   "name": "E9.3 share 0.1: the same holds against the strongest flat method (CG)",
+   "recorded_detail": "x0.38 < x2.00",
+   "recorded_verdict": "PASS",
+   "log_line": 118,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-020",
+   "protocol": "E9",
+   "name": "E9.3 share 0.1: covariant PCG iterations do not grow with resolution while CG grows at every refinement",
+   "recorded_detail": "PCG 13 -> 5; CG 21 -> 178",
+   "recorded_verdict": "PASS",
+   "log_line": 119,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-021",
+   "protocol": "E9",
+   "name": "E9.3 share 0.1: covariant GD uses fewer FLOP than flat GD at every level",
+   "recorded_detail": "2.2x, 2.1x, 1.9x, 1.8x",
+   "recorded_verdict": "PASS",
+   "log_line": 120,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-022",
+   "protocol": "E9",
+   "name": "E9.4 certifiable precision improves at second order (ratio 4 per refinement, within 15%)",
+   "recorded_detail": "3.87, 3.97, 3.99",
+   "recorded_verdict": "PASS",
+   "log_line": 121,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-023",
+   "protocol": "E9",
+   "name": "E9.4 every correct answer is accepted at every resolution",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 122,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-024",
+   "protocol": "E9",
+   "name": "E9.4 the smallest detectable corruption falls with resolution",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 123,
+   "static_class": "NUMERICAL",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-025",
+   "protocol": "E9",
+   "name": "E9.5 the saving per downstream use grows by more than 4x per refinement",
+   "recorded_detail": "x22.1, x16.2, x16.2",
+   "recorded_verdict": "PASS",
+   "log_line": 124,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-026",
+   "protocol": "E9",
+   "name": "E9.5 the stored spectrum is repaid within a finite number of uses at every level",
+   "recorded_detail": "0.29, 0.64, 2.34, 9.04",
+   "recorded_verdict": "PASS",
+   "log_line": 125,
+   "static_class": "COMPARISON",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-027",
+   "protocol": "E9",
+   "name": "E9.6 fault caught: preconditioner without its high-mode term (singular metric)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 126,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-028",
+   "protocol": "E9",
+   "name": "E9.6 fault caught: dataset arm given another surface's eigenbasis (geometry mismatch)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 127,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-029",
+   "protocol": "E9",
+   "name": "E9.6 fault caught: sphere checked against the wrong law l(l+2)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 128,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-030",
+   "protocol": "E9",
+   "name": "E9.6 fault caught: corpus priced without the furnace's recovered electricity",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 129,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-E9-031",
+   "protocol": "E9",
+   "name": "E9.6 fault caught: dataset basis replaced by raw features in the dataset arm",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 130,
+   "static_class": "FAULT",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-001",
+   "protocol": "D",
+   "name": "D1 closure: DERIVED entries name existing, earlier dependencies (acyclic)",
+   "recorded_detail": "43 edges",
+   "recorded_verdict": "PASS",
+   "log_line": 53,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-002",
+   "protocol": "D",
+   "name": "D2 provenance: every BENCH entry carries a citation",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 54,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-003",
+   "protocol": "D",
+   "name": "D2 provenance: every citation key resolves in sn-bibliography.bib",
+   "recorded_detail": "47 keys",
+   "recorded_verdict": "PASS",
+   "log_line": 55,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-004",
+   "protocol": "D",
+   "name": "D2 provenance: every LAW entry is cited or is a definition",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 56,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-005",
+   "protocol": "D",
+   "name": "D3 ranges: every sweep contains its nominal value",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 57,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-006",
+   "protocol": "D",
+   "name": "D3 ranges: every swept BENCH entry declares its least favourable end and takes it as nominal",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 58,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-007",
+   "protocol": "D",
+   "name": "D4 usage: every entry an experiment reads exists in the registry",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 59,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-008",
+   "protocol": "D",
+   "name": "D4 usage: no orphan inputs (every entry is consumed)",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 60,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-009",
+   "protocol": "D",
+   "name": "D5 no module-level numeric constant outside the declared protocol",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 61,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-010",
+   "protocol": "D",
+   "name": "D5 no experiment re-types a registry value or physical constant",
+   "recorded_detail": "60 distinctive values screened",
+   "recorded_verdict": "PASS",
+   "log_line": 62,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-011",
+   "protocol": "D",
+   "name": "D6 coherence: conventions.PUE_HYPERSCALE equals the registry",
+   "recorded_detail": "1.09",
+   "recorded_verdict": "PASS",
+   "log_line": 63,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-012",
+   "protocol": "D",
+   "name": "D6 coherence: conventions.PUE_INDUSTRY_AVG equals the registry",
+   "recorded_detail": "1.4",
+   "recorded_verdict": "PASS",
+   "log_line": 64,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-013",
+   "protocol": "D",
+   "name": "D6 coherence: conventions.PRICE_USD_PER_MWH equals the registry",
+   "recorded_detail": "85.1",
+   "recorded_verdict": "PASS",
+   "log_line": 65,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-014",
+   "protocol": "D",
+   "name": "D6 coherence: conventions.CP_AIR equals the registry",
+   "recorded_detail": "1006.308142514125",
+   "recorded_verdict": "PASS",
+   "log_line": 66,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-015",
+   "protocol": "D",
+   "name": "D6 coherence: E1.R_TH equals the registry",
+   "recorded_detail": "0.05",
+   "recorded_verdict": "PASS",
+   "log_line": 67,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-016",
+   "protocol": "D",
+   "name": "D6 coherence: E1.LEAK_FRAC_REF equals the registry",
+   "recorded_detail": "0.15",
+   "recorded_verdict": "PASS",
+   "log_line": 68,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-017",
+   "protocol": "D",
+   "name": "D6 coherence: E1.H100_TDP equals the registry",
+   "recorded_detail": "700.0",
+   "recorded_verdict": "PASS",
+   "log_line": 69,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-018",
+   "protocol": "D",
+   "name": "D6 coherence: E3 Si class coolant equals the registry",
+   "recorded_detail": "65.0",
+   "recorded_verdict": "PASS",
+   "log_line": 70,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-019",
+   "protocol": "D",
+   "name": "D6 coherence: E3 SiC-max class coolant equals the registry",
+   "recorded_detail": "465.0",
+   "recorded_verdict": "PASS",
+   "log_line": 71,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-020",
+   "protocol": "D",
+   "name": "D6 coherence: E3 furnace overhead equals the registry",
+   "recorded_detail": "0.09000000000000008",
+   "recorded_verdict": "PASS",
+   "log_line": 72,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-021",
+   "protocol": "D",
+   "name": "D6 coherence: E3 MED steam equals the registry",
+   "recorded_detail": "71.0",
+   "recorded_verdict": "PASS",
+   "log_line": 73,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-022",
+   "protocol": "D",
+   "name": "D6 coherence: E3 ORC ceiling equals the registry",
+   "recorded_detail": "0.24",
+   "recorded_verdict": "PASS",
+   "log_line": 74,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-023",
+   "protocol": "D",
+   "name": "D6 coherence: E4 overhead equals the registry",
+   "recorded_detail": "0.09000000000000008",
+   "recorded_verdict": "PASS",
+   "log_line": 75,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-024",
+   "protocol": "D",
+   "name": "D6 coherence: E6 boiler efficiency equals the registry",
+   "recorded_detail": "0.857",
+   "recorded_verdict": "PASS",
+   "log_line": 76,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-025",
+   "protocol": "D",
+   "name": "D6 coherence: E6 CO2 factor equals the registry",
+   "recorded_detail": "0.1810482350537686",
+   "recorded_verdict": "PASS",
+   "log_line": 77,
+   "static_class": "IDENTITY",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-026",
+   "protocol": "D",
+   "name": "D6 coherence: recovery at the SiC design point, E3 scenario = E4 best_recovery",
+   "recorded_detail": "0.239887 vs 0.239887",
+   "recorded_verdict": "PASS",
+   "log_line": 78,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-027",
+   "protocol": "D",
+   "name": "D6 coherence: cycle efficiency at the SiC design point, E3 = E6",
+   "recorded_detail": "0.237327",
+   "recorded_verdict": "PASS",
+   "log_line": 79,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-028",
+   "protocol": "D",
+   "name": "D6 coherence: the derived silicon coolant carries exactly full power at Tj,max",
+   "recorded_detail": "Tj 100.000 degC",
+   "recorded_verdict": "PASS",
+   "log_line": 80,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "CK-D-029",
+   "protocol": "D",
+   "name": "D8 every swept entry is exercised at its range ends by an experiment",
+   "recorded_detail": "",
+   "recorded_verdict": "PASS",
+   "log_line": 81,
+   "static_class": "COHERENCE",
+   "status": "REGISTERED"
+  }
+ ]
+}

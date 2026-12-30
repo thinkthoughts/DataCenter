@@ -1,0 +1,151 @@
+{
+ "id": "RLT-DC-001A",
+ "base": "90de1511b6b640eaf462675131ba51e331ca5653",
+ "total_checks": 454,
+ "total_faults": 41,
+ "protocols": [
+  {
+   "id": "E1",
+   "source": "Scripts/E1_geometric_heat.py",
+   "log": "Experiment Logs/E1_geometric_heat.log",
+   "recorded_checks": 52,
+   "inventoried": 52,
+   "faults": 5,
+   "classes": {
+    "NUMERICAL": 14,
+    "COMPARISON": 14,
+    "PHYSICAL_BOUND": 9,
+    "IDENTITY": 10,
+    "FAULT": 5
+   }
+  },
+  {
+   "id": "E2",
+   "source": "Scripts/E2_insight_baseline.py",
+   "log": "Experiment Logs/E2_insight_baseline.log",
+   "recorded_checks": 75,
+   "inventoried": 75,
+   "faults": 5,
+   "classes": {
+    "NUMERICAL": 51,
+    "IDENTITY": 14,
+    "COMPARISON": 5,
+    "FAULT": 5
+   }
+  },
+  {
+   "id": "E3",
+   "source": "Scripts/E3_cascade.py",
+   "log": "Experiment Logs/E3_cascade.log",
+   "recorded_checks": 104,
+   "inventoried": 104,
+   "faults": 6,
+   "classes": {
+    "COMPARISON": 24,
+    "IDENTITY": 20,
+    "LEDGER": 21,
+    "PHYSICAL_BOUND": 32,
+    "COHERENCE": 1,
+    "FAULT": 6
+   }
+  },
+  {
+   "id": "E4",
+   "source": "Scripts/E4_leakage_crossover.py",
+   "log": "Experiment Logs/E4_leakage_crossover.log",
+   "recorded_checks": 43,
+   "inventoried": 43,
+   "faults": 4,
+   "classes": {
+    "COMPARISON": 12,
+    "PHYSICAL_BOUND": 22,
+    "IDENTITY": 5,
+    "FAULT": 4
+   }
+  },
+  {
+   "id": "E5",
+   "source": "Scripts/E5_tower.py",
+   "log": "Experiment Logs/E5_tower.log",
+   "recorded_checks": 21,
+   "inventoried": 21,
+   "faults": 3,
+   "classes": {
+    "IDENTITY": 2,
+    "PHYSICAL_BOUND": 5,
+    "COMPARISON": 8,
+    "DUPLICATE": 3,
+    "FAULT": 3
+   }
+  },
+  {
+   "id": "E6",
+   "source": "Scripts/E6_best_uses.py",
+   "log": "Experiment Logs/E6_best_uses.log",
+   "recorded_checks": 38,
+   "inventoried": 38,
+   "faults": 5,
+   "classes": {
+    "PHYSICAL_BOUND": 20,
+    "COMPARISON": 10,
+    "IDENTITY": 3,
+    "FAULT": 5
+   }
+  },
+  {
+   "id": "E7",
+   "source": "Scripts/E7_uncertainty.py",
+   "log": "Experiment Logs/E7_uncertainty.log",
+   "recorded_checks": 27,
+   "inventoried": 27,
+   "faults": 3,
+   "classes": {
+    "PHYSICAL_BOUND": 10,
+    "COMPARISON": 9,
+    "IDENTITY": 4,
+    "COHERENCE": 1,
+    "FAULT": 3
+   }
+  },
+  {
+   "id": "E8",
+   "source": "Scripts/E8_incremental_production.py",
+   "log": "Experiment Logs/E8_incremental_production.log",
+   "recorded_checks": 34,
+   "inventoried": 34,
+   "faults": 5,
+   "classes": {
+    "COMPARISON": 17,
+    "IDENTITY": 10,
+    "LEDGER": 2,
+    "FAULT": 5
+   }
+  },
+  {
+   "id": "E9",
+   "source": "Scripts/E9_dataset_value.py",
+   "log": "Experiment Logs/E9_dataset_value.log",
+   "recorded_checks": 31,
+   "inventoried": 31,
+   "faults": 5,
+   "classes": {
+    "COMPARISON": 18,
+    "IDENTITY": 1,
+    "NUMERICAL": 7,
+    "FAULT": 5
+   }
+  },
+  {
+   "id": "D",
+   "source": "dependency_graph.py",
+   "log": "Experiment Logs/dependency_graph.log",
+   "recorded_checks": 29,
+   "inventoried": 29,
+   "faults": 0,
+   "classes": {
+    "COHERENCE": 14,
+    "IDENTITY": 15
+   }
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "id": "RLT-DC-001A",
+ "base": "90de1511b6b640eaf462675131ba51e331ca5653",
+ "count": 41,
+ "classification": "static and provisional; tested at S2",
+ "class_counts": {
+  "PRODUCTION_PREDICATE": 23,
+  "OWN_PREDICATE": 7,
+  "ARITHMETIC": 9,
+  "RESTATEMENT": 2
+ },
+ "faults": [
+  {
+   "id": "FI-E1-1",
+   "check_id": "CK-E1-048",
+   "protocol": "E1",
+   "label": "ellipsoid presented as a sphere (multiplicity check breaks)",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E1-2",
+   "check_id": "CK-E1-049",
+   "protocol": "E1",
+   "label": "heat kernel without mass weighting (heat not conserved)",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E1-3",
+   "check_id": "CK-E1-050",
+   "protocol": "E1",
+   "label": "negative thermal resistance (junction below coolant)",
+   "recorded_result": "caught",
+   "static_class": "OWN_PREDICATE",
+   "note": "the production checks contain no junction-above-coolant test",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E1-4",
+   "check_id": "CK-E1-051",
+   "protocol": "E1",
+   "label": "bandgap sign reversed (leakage falls with heat)",
+   "recorded_result": "caught",
+   "static_class": "ARITHMETIC",
+   "note": "follows from the sign of the exponent",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E1-5",
+   "check_id": "CK-E1-052",
+   "protocol": "E1",
+   "label": "full spectrum costed at n^2 instead of n^3 (tier order breaks)",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E2-1",
+   "check_id": "CK-E2-071",
+   "protocol": "E2",
+   "label": "one byte altered in a dataset entry",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E2-2",
+   "check_id": "CK-E2-072",
+   "protocol": "E2",
+   "label": "eigen-data stored under the wrong surface",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E2-3",
+   "check_id": "CK-E2-073",
+   "protocol": "E2",
+   "label": "reduced-order model truncated to 5 modes",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E2-4",
+   "check_id": "CK-E2-074",
+   "protocol": "E2",
+   "label": "verifier tolerance loosened to 10%",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E2-5",
+   "check_id": "CK-E2-075",
+   "protocol": "E2",
+   "label": "flat descent with step 2.2/lambda_max",
+   "recorded_result": "caught",
+   "static_class": "OWN_PREDICATE",
+   "note": "uses a relative-error test after 200 steps; the production check tests the iteration cap",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E3-1",
+   "check_id": "CK-E3-099",
+   "protocol": "E3",
+   "label": "ORC expander efficiency 1.6 (beats Carnot)",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E3-2",
+   "check_id": "CK-E3-100",
+   "protocol": "E3",
+   "label": "sCO2 turbine efficiency 1.5",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E3-3",
+   "check_id": "CK-E3-101",
+   "protocol": "E3",
+   "label": "recuperator effectiveness 1.5 (temperature cross)",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E3-4",
+   "check_id": "CK-E3-102",
+   "protocol": "E3",
+   "label": "MED loss -0.5 (energy created in effects)",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E3-5",
+   "check_id": "CK-E3-103",
+   "protocol": "E3",
+   "label": "rejected heat dropped from ledger",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E3-6",
+   "check_id": "CK-E3-104",
+   "protocol": "E3",
+   "label": "tower turbine efficiency 4.0",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E4-1",
+   "check_id": "CK-E4-040",
+   "protocol": "E4",
+   "label": "leakage switched off (dyn share constant)",
+   "recorded_result": "caught",
+   "static_class": "OWN_PREDICATE",
+   "note": "the fault block tests strict decrease; the production check CK-E4-001 tests non-increase and is predicted to PASS under this fault; CK-E4-003 is predicted to catch it",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E4-2",
+   "check_id": "CK-E4-041",
+   "protocol": "E4",
+   "label": "ORC expander efficiency 1.6 in the recovery model",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E4-3",
+   "check_id": "CK-E4-042",
+   "protocol": "E4",
+   "label": "hot silicon credited with the baseline dynamic share",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E4-4",
+   "check_id": "CK-E4-043",
+   "protocol": "E4",
+   "label": "recovered electricity exceeding the heat input",
+   "recorded_result": "caught",
+   "static_class": "ARITHMETIC",
+   "note": "eta + 2 x 0.09 + 1 > 1 for every eta >= 0",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E5-1",
+   "check_id": "CK-E5-019",
+   "protocol": "E5",
+   "label": "tower efficiency computed with T0 in Celsius",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E5-2",
+   "check_id": "CK-E5-020",
+   "protocol": "E5",
+   "label": "humid enthalpy replaced by half the dry value",
+   "recorded_result": "caught",
+   "static_class": "ARITHMETIC",
+   "note": "0.5x > x is false for every x > 0",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E5-3",
+   "check_id": "CK-E5-021",
+   "protocol": "E5",
+   "label": "turbine extracting more than the full pressure drop (factor 1.5)",
+   "recorded_result": "caught",
+   "static_class": "ARITHMETIC",
+   "note": "1.5 x 0.77 > 1",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E6-1",
+   "check_id": "CK-E6-034",
+   "protocol": "E6",
+   "label": "boiler efficiency 1.2 (heat worth more than its fuel)",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E6-2",
+   "check_id": "CK-E6-035",
+   "protocol": "E6",
+   "label": "electricity at the SiC design point valued at 60% conversion",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E6-3",
+   "check_id": "CK-E6-036",
+   "protocol": "E6",
+   "label": "silicon heat assigned to plastics pyrolysis",
+   "recorded_result": "caught",
+   "static_class": "RESTATEMENT",
+   "note": "evaluates the unfaulted state; same content as CK-E6-007",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E6-4",
+   "check_id": "CK-E6-037",
+   "protocol": "E6",
+   "label": "negative carbon price",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E6-5",
+   "check_id": "CK-E6-038",
+   "protocol": "E6",
+   "label": "heat credited at twice its displaced-fuel value",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E7-1",
+   "check_id": "CK-E7-025",
+   "protocol": "E7",
+   "label": "expander efficiency 1.6 in a sample (rejected, never selected)",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E7-2",
+   "check_id": "CK-E7-026",
+   "protocol": "E7",
+   "label": "negative overhead inflates savings above the no-overhead ceiling",
+   "recorded_result": "caught",
+   "static_class": "ARITHMETIC",
+   "note": "savings are linear and decreasing in overhead",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E7-3",
+   "check_id": "CK-E7-027",
+   "protocol": "E7",
+   "label": "leakage credit folded into the primary result",
+   "recorded_result": "caught",
+   "static_class": "ARITHMETIC",
+   "note": "an inequality test between two formulas with different credits",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E8-1",
+   "check_id": "CK-E8-030",
+   "protocol": "E8",
+   "label": "boiler efficiency 1.2 (heat from less gas than its energy)",
+   "recorded_result": "caught",
+   "static_class": "OWN_PREDICATE",
+   "note": "E8 has no production boiler-efficiency check; E6 has one (inputs_ok)",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E8-2",
+   "check_id": "CK-E8-031",
+   "protocol": "E8",
+   "label": "integrated output above its input (power 0.5 plus all heat)",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E8-3",
+   "check_id": "CK-E8-032",
+   "protocol": "E8",
+   "label": "value-added reference added to displacement (double count)",
+   "recorded_result": "caught",
+   "static_class": "ARITHMETIC",
+   "note": "a + b > b for every a > 0",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E8-4",
+   "check_id": "CK-E8-033",
+   "protocol": "E8",
+   "label": "negative energy-to-value ratio",
+   "recorded_result": "caught",
+   "static_class": "ARITHMETIC",
+   "note": "sign of a reciprocal",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E8-5",
+   "check_id": "CK-E8-034",
+   "protocol": "E8",
+   "label": "cracker pyrolysis assigned to the hottest chip",
+   "recorded_result": "caught",
+   "static_class": "RESTATEMENT",
+   "note": "evaluates the unfaulted state; same content as CK-E8-016",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E9-1",
+   "check_id": "CK-E9-027",
+   "protocol": "E9",
+   "label": "preconditioner without its high-mode term (singular metric)",
+   "recorded_result": "caught",
+   "static_class": "OWN_PREDICATE",
+   "note": "the fault block tests for the sentinel -1; production checks CK-E9-009/010 and siblings compare iteration counts and are predicted to PASS when both counts are -1",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E9-2",
+   "check_id": "CK-E9-028",
+   "protocol": "E9",
+   "label": "dataset arm given another surface's eigenbasis (geometry mismatch)",
+   "recorded_result": "caught",
+   "static_class": "OWN_PREDICATE",
+   "note": "no production check compares own and foreign bases",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E9-3",
+   "check_id": "CK-E9-029",
+   "protocol": "E9",
+   "label": "sphere checked against the wrong law l(l+2)",
+   "recorded_result": "caught",
+   "static_class": "OWN_PREDICATE",
+   "note": "the wrong-law comparison exists only in the fault block",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E9-4",
+   "check_id": "CK-E9-030",
+   "protocol": "E9",
+   "label": "corpus priced without the furnace's recovered electricity",
+   "recorded_result": "caught",
+   "static_class": "ARITHMETIC",
+   "note": "holds for every positive recovery",
+   "status": "REGISTERED"
+  },
+  {
+   "id": "FI-E9-5",
+   "check_id": "CK-E9-031",
+   "protocol": "E9",
+   "label": "dataset basis replaced by raw features in the dataset arm",
+   "recorded_result": "caught",
+   "static_class": "PRODUCTION_PREDICATE",
+   "note": "",
+   "status": "REGISTERED"
+  }
+ ]
+}
